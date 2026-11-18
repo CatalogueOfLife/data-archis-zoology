@@ -829,8 +829,7 @@ Animalia [kingdom]
           Protophormia [genus]
             Protophormia terraenovae [species] {VERN=nld:blauwe keizervlieg,eng:northern blowfly}
         Cyclorrapha [family]
-          Cyclorrhapha [unranked]
-            =Muscomorpha [unranked]
+          =Muscomorpha [unranked]
         Nematocera [genus]
         Sepsidae [family] {VERN=nld:wappervliegen,eng:black scavenger flies}
       Hemiptera [order]
@@ -852,10 +851,10 @@ Animalia [kingdom]
           Bovicola Ewing, 1929 [genus]
             Bovicola bovis (Linnaeus, 1758)
               =Damalinia bovis (Linnaeus, 1758) [species]
-            Bovicola caprae [species]
+            Bovicola caprae [species] {VERN=nld:runderluis}
               =Damalinia caprae [species]
           Damalinia Mjoberg, 1910 [genus]
-            Damalinia ovis [species] {VERN=nld:schapeluis}
+            Damalinia ovis [species] {VERN=nld:schapenluis}
               =Bovicola ovis [species]
       Phthiraptera [order]
         Haematopinidae [family]
@@ -1050,10 +1049,10 @@ Animalia [kingdom]
         Ranidae [family] {VERN=nld:kikvorsen,nld:echte kikkers,eng:frogs}
           Pelophylax [genus]
           Rana [genus] {VERN=nld:kikker,eng:frog}
-            Rana arvalis [species] {VERN=nld:heikikvors,eng:moor frog}
-            Rana dalmatina [species] {VERN=nld:springkikvors,eng:agile frog}
+            Rana arvalis [species] {VERN=nld:heikikvors,nld:heikikker,eng:moor frog}
+            Rana dalmatina [species] {VERN=nld:springkikvors,nld:springkikker,eng:agile frog}
             Rana esculenta [species] {VERN=nld:groene kikvors,nld:bastaardkikker,eng:green frog}
-            Rana ridibunda [species] {VERN=nld:meerkikvors,eng:lake frog}
+            Rana ridibunda [species] {VERN=nld:meerkikvors,nld:meerkikker,eng:lake frog}
             Rana temporaria [species] {VERN=nld:bruine kikvors,eng:grass frog,nld:bruine kikker,eng:common frog}
       Caudata [order]
         Salamandridae [family] {VERN=nld:salamanders,eng:salamanders}
@@ -1608,7 +1607,7 @@ Animalia [kingdom]
         Cricetidae [family]
           Cricetus [genus]
             Cricetus cricetus [species] {VERN=nld:hamster,nld:korenwolf,eng:common hamster, GROUP=Game mammals}
-        Gliridae [family] {VERN=nld:slaapmuizen,eng:dormouses}
+        Gliridae [family] {VERN=nld:slaapmuizen,eng:dormice}
           Eliomys [genus]
             Eliomys quercinus [species] {VERN=nld:eikelmuis,eng:garden dormouse}
           Muscardinus [genus]
@@ -1797,9 +1796,6 @@ Animalia [kingdom]
           Hydractinia [genus]
             Hydractinia echinata [species]
   Echinodermata [phylum]
-    Ophiurida [order]
-      Ophiuridae [family]
-        Ophiura [genus] {VERN=nld:slangster}
     Echinoidea [class] {VERN=nld:zee-egels,eng:sea-urchins}
       Clypeasteroida [order]
         Fibulariidae [family]
@@ -1810,6 +1806,9 @@ Animalia [kingdom]
           Echinocardium [genus]
             Echinocardium cordatum [species] {VERN=nld:hartvormige zeeklit,eng:sea potato}
     Ophiuroidea [class] {VERN=nld:slangsterren,eng:brittle stars}
+      Ophiurida [order]
+        Ophiuridae [family]
+          Ophiura [genus] {VERN=nld:slangster}
   Ectoprocta [phylum]
     Gymnolaemata [class]
       Cheilostomatida [order]
@@ -1825,81 +1824,81 @@ Animalia [kingdom]
       Arcoida [order]
         Glycymerididae [family]
           Glycymeris [genus]
-            Glycymeris glycymeris [species] {VERN=nld:gewone marmerschelp,eng:dog cockle}
+            Glycymeris glycymeris [species] {VERN=nld:gewone marmerschelp,eng:dog cockle, ENV=marine}
       Myoida [order]
         Hiatellidae [family]
           Hiatella Bosc, 1801 [genus]
-            Hiatella arctica [species] {VERN=nld:noordse rotsboorder,eng:Norwegian rock-borer}
+            Hiatella arctica [species] {VERN=nld:noordse rotsboorder,eng:Norwegian rock-borer, ENV=marine}
               =Hiatella striata [species]
         Myidae [family]
           Mya [genus] {VERN=nld:gaper}
-            Mya arenaria [species] {VERN=eng:cockle brillon,nld:gortschelp,nld:grote strandgaper,eng:sand gaper,nld:strandgaper,eng:soft-shelled clam}
-            Mya truncata [species] {VERN=nld:afgeknotte gaper,eng:blunt gaper}
+            Mya arenaria [species] {VERN=eng:cockle brillon,nld:gortschelp,nld:grote strandgaper,eng:sand gaper,nld:strandgaper,eng:soft-shelled clam, ENV=marine}
+            Mya truncata [species] {VERN=nld:afgeknotte gaper,eng:blunt gaper, ENV=marine}
           Sphenia [genus]
-            Sphenia binghami [species] {VERN=nld:kleine gaper,eng:small gaper}
+            Sphenia binghami [species] {VERN=nld:kleine gaper,eng:small gaper, ENV=marine}
         Pholadidae [family]
           Barnea [genus]
-            Barnea candida [species] {VERN=nld:witte boormossel,eng:white piddock}
+            Barnea candida [species] {VERN=nld:witte boormossel,eng:white piddock, ENV=marine}
           Pholas [genus]
-            Pholas dactylus [species] {VERN=nld:pholade,nld:gewone boormossel,eng:common piddock}
+            Pholas dactylus [species] {VERN=nld:pholade,nld:gewone boormossel,eng:common piddock, ENV=marine}
           Zirfaea [genus]
-            Zirfaea crispata (Linnaeus, 1758) [species] {VERN=nld:ruwe boormossel,eng:oval piddock}
+            Zirfaea crispata (Linnaeus, 1758) [species] {VERN=nld:ruwe boormossel,eng:oval piddock, ENV=marine}
         Teredinidae [family]
           Teredo [genus]
-            Teredo navalis [species] {VERN=nld:paalworm,nld:gewone paalworm,eng:ship worm}
+            Teredo navalis [species] {VERN=nld:paalworm,nld:gewone paalworm,eng:ship worm, ENV=marine}
       Mytiloida [order]
         Mytilidae [family]
           Modiolus [genus]
-            Modiolus modiolus [species] {VERN=nld:paardemossel,nld:gewone paardenmossel,eng:common horse mussel}
+            Modiolus modiolus [species] {VERN=nld:paardemossel,nld:gewone paardenmossel,eng:common horse mussel, ENV=marine}
           Mytilus [genus]
-            Mytilus edulis [species] {VERN=eng:blue mussel,nld:mossel,eng:common mussel}
+            Mytilus edulis [species] {VERN=eng:blue mussel,nld:mossel,eng:common mussel, ENV=marine}
       Nuculoida [order]
         Nuculidae [family]
           Nucula [genus]
-            Nucula nitidosa [species] {VERN=nld:glanzende parelmoerneut,nld:driehoekige parelmoerneut}
-            Nucula nucleus [species] {VERN=nld:ovale parelmoerneut,eng:common nut-shell}
+            Nucula nitidosa [species] {VERN=nld:glanzende parelmoerneut,nld:driehoekige parelmoerneut, ENV=marine}
+            Nucula nucleus [species] {VERN=nld:ovale parelmoerneut,eng:common nut-shell, ENV=marine}
       Ostreoida [order]
         Ostreidae [family]
           Ostrea [genus]
-            Ostrea edulis [species] {VERN=eng:common oyster,nld:oester,nld:gewone oester,eng:oyster}
+            Ostrea edulis [species] {VERN=eng:common oyster,nld:oester,nld:gewone oester,eng:oyster, ENV=marine}
           Crassostrea [genus]
-            Crassostrea angulata [species] {VERN=nld:Portugese oester,eng:Portuguese oyster}
-            Crassostrea gigas [species] {VERN=nld:Japanse oester,eng:Japanese oyster}
+            Crassostrea angulata [species] {VERN=nld:Portugese oester,eng:Portuguese oyster, ENV=marine}
+            Crassostrea gigas [species] {VERN=nld:Japanse oester,eng:Japanese oyster, ENV=marine}
       Pectinoida [order]
         Pectinidae [family]
-          Aequipecten [genus] {VERN=nld:mantelschelpen,eng:scallop}
-            Aequipecten opercularis [species] {VERN=nld:wijde mantel,eng:quin}
+          Aequipecten [genus] {VERN=nld:mantelschelpen,eng:scallop, ENV=marine}
+            Aequipecten opercularis [species] {VERN=nld:wijde mantel,eng:quin, ENV=marine}
               =Chlamys opercularis [species]
           Mimachlamys [genus]
-            Mimachlamys varia [species] {VERN=nld:bonte mantel,eng:variegated scallop}
+            Mimachlamys varia [species] {VERN=nld:bonte mantel,eng:variegated scallop, ENV=marine}
               =Chlamys varia [species]
           Pecten [genus]
-            Pecten jacobaeus [species] {VERN=nld:Mediterrane Sint-Jakobsschelp,eng:scallop,eng:clam}
-            Pecten maximus [species] {VERN=nld:Sint-Jacobsschelp,eng:giant scallop}
+            Pecten jacobaeus [species] {VERN=nld:Mediterrane Sint-Jakobsschelp,eng:scallop,eng:clam, ENV=marine}
+            Pecten maximus [species] {VERN=nld:Sint-Jacobsschelp,eng:giant scallop, ENV=marine}
         Petricolidae [family]
           Petricolaria [genus]
-            Petricolaria pholadiformis [species] {VERN=nld:amerikaanse boormossel}
+            Petricolaria pholadiformis [species] {VERN=nld:Amerikaanse boormossel, ENV=marine}
               =Petricola pholadiformis [species]
       Pholadomyoida [order]
         Thraciidae [family]
           Thracia [genus]
-            Thracia phaseolina [species] {VERN=nld:gewone papierschelp,eng:papery lantern-shell}
+            Thracia phaseolina [species] {VERN=nld:gewone papierschelp,eng:papery lantern-shell, ENV=marine}
               =Thracia papyracea [species]
       Pterioida [order]
         Anomiidae [family]
           Anomia [genus]
-            Anomia ephippium [species] {VERN=nld:paardezadel,eng:saddle oyster}
+            Anomia ephippium [species] {VERN=nld:paardenzadel,eng:saddle oyster, ENV=marine}
         Limidae [family]
           Limaria [genus]
             Limaria loscombi (G. B. Sowerby I, 1823)
-              =Lima loscombi G. B. Sowerby I, 1823 [species] {VERN=nld:scheve vijlschelp}
+              =Lima loscombi G. B. Sowerby I, 1823 [species] {VERN=nld:scheve vijlschelp, ENV=marine}
       Unionoida [order]
         Margaritiferidae [family]
           Pseudunio [genus]
             Pseudunio auricularia [species] {VERN=nld:rivierparelmossel,eng:Spengler's freshwater mussel, ENV=freshwater}
         Unionidae [family]
           Anodonta [genus] {ENV=freshwater}
-            Anodonta cygnea [species] {VERN=nld:zwanemossel,nld:brede zwanenmossel,eng:swan mussel}
+            Anodonta cygnea [species] {VERN=nld:zwanemossel,nld:brede zwanenmossel,eng:swan mussel, ENV=freshwater}
               =Anodonta cygnaea [species] {ENV=freshwater}
           Unio [genus] {VERN=nld:stroommossel, ENV=freshwater}
             Unio crassus [species] {VERN=nld:Bataafse stroommossel, ENV=freshwater}
@@ -1909,71 +1908,71 @@ Animalia [kingdom]
       Veneroida [order]
         Arcticidae [family]
           Arctica [genus]
-            Arctica islandica [species] {VERN=nld:noordkromp,eng:Iceland cyprina}
+            Arctica islandica [species] {VERN=nld:noordkromp,eng:Iceland cyprina, ENV=marine}
         Astartidae [family]
           Tridonta [genus]
-            Tridonta montagui [species] {VERN=nld:Driehoekige astarte}
-              =Astarte montagui [species] {VERN=nld:driehoekige astarte}
+            Tridonta montagui [species] {VERN=nld:Driehoekige astarte, ENV=marine}
+              =Astarte montagui [species] {VERN=nld:driehoekige astarte, ENV=marine}
         Cardiidae [family]
           Acanthocardia [genus]
             Acanthocardia echinata [species]
-              =Acanthocardia echinatum [species] {VERN=nld:gedoornde hartschelp,eng:prickly cockle}
+              =Acanthocardia echinatum [species] {VERN=nld:gedoornde hartschelp,eng:prickly cockle, ENV=marine}
               =Cardium echinatum Linnaeus, 1758 [species]
           Cerastoderma [genus] {VERN=nld:hartschelp}
-            Cerastoderma edule [species] {VERN=nld:eetbare hartschelp,nld:kokkel,nld:gewone kokkel,eng:common cockle}
+            Cerastoderma edule [species] {VERN=nld:eetbare hartschelp,nld:kokkel,nld:gewone kokkel,eng:common cockle, ENV=marine}
               =Cardium edule Pallary, 1913 [species]
             Cerastoderma glaucum [species] {VERN=nld:brakwaterkokkel, ENV=freshwater}
               =Cerastoderma lamarcki [species]
           Laevicardium [genus]
-            Laevicardium crassum [species] {VERN=nld:noorse hartschelp,eng:smooth cockle}
+            Laevicardium crassum [species] {VERN=nld:noorse hartschelp,eng:smooth cockle, ENV=marine}
         Donacidae [family]
           Donax [genus]
-            Donax vittatus [species] {VERN=eng:banded wedge-shell,nld:zaagje,eng:wedge shell}
+            Donax vittatus [species] {VERN=eng:banded wedge-shell,nld:zaagje,eng:wedge shell}, ENV=marine}
         Dreissenidae [family]
           Dreissena [genus]
             Dreissena polymorpha [species] {VERN=nld:gewone driehoeksmossel,eng:zebra mussel, ENV=freshwater}
         Erycinidae [family]
           Lasaea [genus]
-            Lasaea rubra [species] {VERN=nld:korstmosschelpje,eng:ruddy lasaea}
+            Lasaea rubra [species] {VERN=nld:korstmosschelpje,eng:ruddy lasaea, ENV=marine}
         Kelliidae [family]
           Kellia [genus]
-            Kellia suborbicularis [species] {VERN=nld:holteschelpje,eng:globose kelly-shell, ENV=freshwater}
+            Kellia suborbicularis [species] {VERN=nld:holteschelpje,eng:globose kelly-shell, ENV=marine}
         Lucinidae [family]
           Lucinella [genus]
-            Lucinella divaricata [species] {VERN=nld:vorkstrepige telline,nld:dubbeltjesschelp}
+            Lucinella divaricata [species] {VERN=nld:vorkstrepige telline,nld:dubbeltjesschelp, ENV=marine}
         Mactridae [family]
           Lutraria [genus]
-            Lutraria lutraria [species] {VERN=nld:otterschelp,nld:ovale slijkschelp,nld:gewone otterschelp,eng:common otter-shell}
+            Lutraria lutraria [species] {VERN=nld:otterschelp,nld:ovale slijkschelp,nld:gewone otterschelp,eng:common otter-shell, ENV=marine}
           Mactra [genus]
-            Mactra stultorum  (Linnaeus, 1758) [species] {VERN=nld:grote strandschelp,eng:trough shell}
+            Mactra stultorum  (Linnaeus, 1758) [species] {VERN=nld:grote strandschelp,eng:trough shell, ENV=marine}
               =Mactra corallina Montagu, 1808 [species]
           Spisula [genus] {VERN=nld:strandschelp}
-            Spisula elliptica [species] {VERN=nld:ovale strandschelp,eng:elliptical trough-shell}
-            Spisula solida [species] {VERN=nld:stevige strandschelp,eng:thick trough-shell}
-            Spisula subtruncata [species] {VERN=nld:halfgeknotte strandschelp,eng:cut trough-shell}
+            Spisula elliptica [species] {VERN=nld:ovale strandschelp,eng:elliptical trough-shell, ENV=marine}
+            Spisula solida [species] {VERN=nld:stevige strandschelp,eng:thick trough-shell, ENV=marine}
+            Spisula subtruncata [species] {VERN=nld:halfgeknotte strandschelp,eng:cut trough-shell, ENV=marine}
         Montacutidae [family]
           Kurtiella [genus]
-            Kurtiella bidentata [species]
+            Kurtiella bidentata [species] {VERN=nld:tweetandschelpje, ENV=marine}
               =Mysella bidentata [species]
         Neoleptonidae [family]
           Epilepton [genus]
-            Epilepton clarkiae [species] {VERN=nld:drietandschelpje}
+            Epilepton clarkiae [species] {VERN=nld:drietandschelpje, ENV=marine}
         Pharidae [family]
           Ensis [genus]
-            Ensis magnus [species] {VERN=nld:grote zwaardschede}
+            Ensis magnus [species] {VERN=nld:grote zwaardschede, ENV=marine}
               =Ensis arcuatis [species]
-            Ensis ensis [species] {VERN=eng:common razor,nld:kleine zwaardschede,eng:sabre razor}
-            Ensis siliqua [species] {VERN=nld:groot tafelmesheft,eng:pod razor}
+            Ensis ensis [species] {VERN=eng:common razor,nld:kleine zwaardschede,eng:sabre razor, ENV=marine}
+            Ensis siliqua [species] {VERN=nld:groot tafelmesheft,eng:pod razor, ENV=marine}
         Psammobiidae [family]
           Gari [genus]
-            Gari fervensis [species] {VERN=nld:geplooide zonneschelp}
+            Gari fervensis [species] {VERN=nld:geplooide zonneschelp, ENV=marine}
         Scrobiculariidae [family]
           Scrobicularia [genus]
-            Scrobicularia plana [species] {VERN=eng:furrow shell,nld:platte slijkgaper,eng:peppery furrow-shell}
+            Scrobicularia plana [species] {VERN=eng:furrow shell,nld:platte slijkgaper,eng:peppery furrow-shell, ENV=marine}
         Semelidae [family]
           Abra [genus]
-            Abra alba [species] {VERN=nld:witte dunschaal,eng:white furrow-shell}
-            Abra tenuis [species] {VERN=nld:tere dunschaal,eng:thin furrow-shell}
+            Abra alba [species] {VERN=nld:witte dunschaal,eng:white furrow-shell, ENV=marine}
+            Abra tenuis [species] {VERN=nld:tere dunschaal,eng:thin furrow-shell, ENV=marine}
         Sphaeriidae [family] {ENV=freshwater}
           Pisidium [genus] {VERN=nld:fijnschaal, ENV=freshwater}
             Pisidium amnicum [species] {VERN=nld:rivier-erwtenmossel,nld:rivierfijnschaal,eng:large pea shell, ENV=freshwater}
@@ -1983,76 +1982,76 @@ Animalia [kingdom]
             Pisidium moitessierianum [species] {VERN=nld:dwergerwtenmossel, ENV=freshwater}
           Sphaerium [genus] {VERN=nld:hoornschaal, ENV=freshwater}
             Sphaerium corneum [species] {VERN=nld:gewone hoornschaal,eng:horny orb mussel, ENV=freshwater}
-            Sphaerium lacustre [species] {VERN=nld:moerashoornschaal,eng:lake orb mussel}
+            Sphaerium lacustre [species] {VERN=nld:moerashoornschaal,eng:lake orb mussel, ENV=freshwater}
               =Musculium lacustre [species] {ENV=freshwater}
             Sphaerium rivicola [species] {VERN=nld:rivierhoornschaal,eng:nut orb mussel, ENV=freshwater}
-            Sphaerium solidum [species] {VERN=nld:stevige hoornschaal}
+            Sphaerium solidum [species] {VERN=nld:stevige hoornschaal, ENV=freshwater}
           Musculium [genus]
         Tellinidae [family] {VERN=nld:platschelp,eng:tellin clams, ENV=marine}
           Angulus [genus]
           Macoma [genus]
-            Macoma balthica [species] {VERN=nld:nonnetje,eng:Baltic tellin}
+            Macoma balthica [species] {VERN=nld:nonnetje,eng:Baltic tellin, ENV=marine}
           Fabulina [genus]
             Fabulina fabula [species]           
-              =Tellina fabula [species] {VERN=nld:rechtgestreepte platschelp,eng:bean-like tellin}
+              =Tellina fabula [species] {VERN=nld:rechtgestreepte platschelp,eng:bean-like tellin, ENV=marine}
               =Angulus fabula [species]
           Asbjornsenia [genus]
             Asbjornsenia pygmaea [species]           
-              =Tellina pusilla R. A. Philippi, 1836 [species] {VERN=nld:kleine platschelp,eng:little tellin}
+              =Tellina pusilla R. A. Philippi, 1836 [species] {VERN=nld:kleine platschelp,eng:little tellin, ENV=marine}
               =Tellina pygmaea [species]
           Macomangulus [genus]
             Macomangulus tenuis [species]
-              =Tellina tenuis [species] {VERN=nld:tere platschelp,eng:thin tellen}
+              =Tellina tenuis [species] {VERN=nld:tere platschelp,eng:thin tellen, ENV=marine}
               =Angulus tenuis [species]
         Veneridae [family]
           Callista [genus]
-            Callista chione [species]
+            Callista chione [species] {ENV=marine}
           Chamelea [genus]
-            Chamelea striatula [species] {VERN=eng:venus shell,nld:gewone venusschelp,nld: venusschelp,eng:striped venus}
+            Chamelea striatula [species] {VERN=eng:venus shell,nld:gewone venusschelp,nld: venusschelp,eng:striped venus, ENV=marine}
               =Chamelea gallina [species]
           Dosinia [genus]
-            Dosinia exoleta [species] {VERN=nld:gewone artemisschelp,eng:rayed artemis}
+            Dosinia exoleta [species] {VERN=nld:gewone artemisschelp,eng:rayed artemis, ENV=marine}
           Mercenaria [genus]
-            Mercenaria mercenaria [species] {VERN=nld:Amerikaanse venusschelp,eng:clam}
+            Mercenaria mercenaria [species] {VERN=nld:Amerikaanse venusschelp,eng:clam, ENV=marine}
           Venerupis [genus]
-            Venerupis corrugata [species] {VERN=nld:tapijtschelp}
+            Venerupis corrugata [species] {VERN=nld:tapijtschelp, ENV=marine}
               =Venerupis senegalensis [species]
               =Venerupis pullastra [species] {VERN=nld:gewone tapijtschelp,eng:pullet carpet-shell}
           Venus [genus]
-            Venus verrucosa [species] {VERN=eng:warted venus shell,nld:wrattige venusschelp,eng:warty venus}
+            Venus verrucosa [species] {VERN=eng:warted venus shell,nld:wrattige venusschelp,eng:warty venus, ENV=marine}
     Cephalopoda [class]
       Sepiida [order]
         Sepiidae [family]
           Sepia [genus]
-            Sepia officinalis [species] {VERN=nld:zeekat}
+            Sepia officinalis [species] {VERN=nld:zeekat, ENV=marine}
     Gastropoda [class] {VERN=nld:slakken,eng:gastropods}
       Archaeogastropoda [order]
         Haliotidae [family]
           Haliotis [genus]
-            Haliotis tuberculata [species] {VERN=nld:zee-oor,nld:gewone zeeoor,nld:zeeoor}
+            Haliotis tuberculata [species] {VERN=nld:zee-oor,nld:gewone zeeoor,nld:zeeoor, ENV=marine}
         Patellidae [family]
           Patella [genus] {VERN=nld:schaalhoren,eng:limpet}
-            Patella ulyssiponensis [species] {VERN=nld:ruwe schaalhoren}
+            Patella ulyssiponensis [species] {VERN=nld:ruwe schaalhoren, ENV=marine}
               =Patella athletica [species]
-            Patella depressa [species] {VERN=nld:gekleurde schaalhoren,eng:black-footed limpet}
+            Patella depressa [species] {VERN=nld:gekleurde schaalhoren,eng:black-footed limpet, ENV=marine}
               =Patella intermedia [species]
-            Patella vulgata [species] {VERN=nld:schaalhoren,eng:common limpet}
+            Patella vulgata [species] {VERN=nld:schaalhoren,eng:common limpet, ENV=marine}
         Trochidae [family]
           Calliostoma [genus]
-            Calliostoma zizyphinum [species] {VERN=nld:gewone priktolhoren,nld:Priktolhoren}
+            Calliostoma zizyphinum [species] {VERN=nld:gewone priktolhoren,nld:Priktolhoren, ENV=marine}
           Gibbula Risso, 1826 [genus] {VERN=nld:tolhoren}
-            Gibbula magus [species] {VERN=nld:geknobbelde tolhoren,eng:painted top-shell}
+            Gibbula magus [species] {VERN=nld:geknobbelde tolhoren,eng:painted top-shell, ENV=marine}
           Jujubinus [genus]
-            Jujubinus exasperatus [species] {VERN=nld:gekielde kegeltolhoren}
+            Jujubinus exasperatus [species] {VERN=nld:gekielde kegeltolhoren, ENV=marine}
           Steromphala J. E. Gray, 1847 [genus]
-            Steromphala cineraria (Linnaeus, 1758)
-              =Gibbula cineraria [species] {VERN=nld:asgrauwe tolhoren}
-            Steromphala pennanti (R. A. Philippi, 1851)
-              =Gibbula pennanti [species] {VERN=nld:gevlamde tolhoren,eng:pennant's top-shell}
-            Steromphala tumida (Montagu, 1803) [species]
-              =Gibbula tumida [species] {VERN=nld:gezwollen tolhoren,eng:swollen top-shell}
-            Steromphala umbilicalis (da Costa, 1778)
-              =Gibbula umbilicalis [species] {VERN=nld:genavelde tolhoren,eng:flat top-shell}
+            Steromphala cineraria (Linnaeus, 1758) {VERN=nld:asgrauwe tolhoren, ENV=marine}
+              =Gibbula cineraria [species]
+            Steromphala pennanti (R. A. Philippi, 1851) {VERN=nld:gevlamde tolhoren,eng:pennant's top-shell, ENV=marine}
+              =Gibbula pennanti [species]
+            Steromphala tumida (Montagu, 1803) [species] {VERN=nld:gezwollen tolhoren,eng:swollen top-shell, ENV=marine}
+              =Gibbula tumida [species]
+            Steromphala umbilicalis (da Costa, 1778) {VERN=nld:genavelde tolhoren,eng:flat top-shell, ENV=marine}
+              =Gibbula umbilicalis [species]
       Architaenioglossa [order]
         Viviparidae [family]
           Viviparus [genus] {VERN=nld:moerasslak,eng:river snails, ENV=freshwater}
@@ -2067,17 +2066,17 @@ Animalia [kingdom]
       Bullomorpha [order]
         Acteonidae [family]
           Acteon [genus]
-            Acteon tornatilis [species] {VERN=nld:spoelhoren,eng:ataeon shell}
+            Acteon tornatilis [species] {VERN=nld:spoelhoren,eng:ataeon shell, ENV=marine}
         Pyramidellidae [family]
           Chrysallida [genus]
           Odostomia [genus]
-            Odostomia unidentata [species] {VERN=nld:breed tandhorentje}
+            Odostomia unidentata [species] {VERN=nld:breed tandhorentje, ENV=marine}
           Brachystomia [genus]
-            Brachystomia scalaris [species] {VERN=nld:mosselslurpertje}
+            Brachystomia scalaris [species] {VERN=nld:mosselslurpertje, ENV=marine}
               =Odostomia scalaris (MacGillivray, 1843) [species]
         Retusidae [family]
           Retusa [genus]
-            Retusa obtusa [species] {VERN=nld:oubliehoren,eng:blunt bubble-shell}
+            Retusa obtusa [species] {VERN=nld:oubliehoren,eng:blunt bubble-shell, ENV=marine}
       Ectobranchia [order]
         Valvatidae [family]
           Valvata [genus] {VERN=nld:pluimdrager, ENV=freshwater}
@@ -2086,33 +2085,33 @@ Animalia [kingdom]
       Heterogastropoda [order]
         Epitoniidae [family]
           Epitonium [genus]
-            Epitonium clathrus [species] {VERN=nld:wenteltrap,eng:common wentletrap}
+            Epitonium clathrus [species] {VERN=nld:wenteltrap,eng:common wentletrap, ENV=marine}
       Mesogastropoda [order]
         Aporrhaidae [family]
           Aporrhais [genus]
-            Aporrhais pespelecani [species] {VERN=nld:pelikaansvoet,eng:pelican's-foot}
+            Aporrhais pespelecani [species] {VERN=nld:pelikaansvoet,eng:pelican's-foot, ENV=marine}
         Calyptraeidae [family]
           Calyptraea [genus]
-            Calyptraea chinensis [species] {VERN=nld:chinees hoedje,eng:cup-and-saucer limpet}
+            Calyptraea chinensis [species] {VERN=nld:chinees hoedje,eng:cup-and-saucer limpet, ENV=marine}
           Crepidula [genus]
-            Crepidula fornicata [species] {VERN=eng:boat shell,nld:muiltje,eng:American slipper limpet}
+            Crepidula fornicata [species] {VERN=eng:boat shell,nld:muiltje,eng:American slipper limpet, ENV=marine}
         Cerithiidae [family]
           Bittium [genus]
-            Bittium reticulatum [species] {VERN=nld:priemhorentje,nld:muizenkeutel,eng:small needle-whelk}
+            Bittium reticulatum [species] {VERN=nld:priemhorentje,nld:muizenkeutel,eng:small needle-whelk, ENV=marine}
         Lamellariidae [family]
           Velutina [genus]
-            Velutina velutina [species] {VERN=nld:gewone fluweelhoren,eng:velvet-shell}
+            Velutina velutina [species] {VERN=nld:gewone fluweelhoren,eng:velvet-shell, ENV=marine}
         Littorinidae [family]
-          Littorina [genus] {VERN=nld:alikruik,eng:periwinkle}
-            Littorina littorea [species] {VERN=eng:common periwinkle,nld:gewone alikruik,eng:periwinkle}
-            Littorina obtusata [species] {VERN=eng:dwarf winkle,nld:stompe alikruik,eng:smooth periwinkle}
-            Littorina saxatilis [species] {VERN=eng:rough winkle,nld:ruwe alikruik,eng:rough periwinkle}
+          Littorina [genus] {VERN=nld:alikruik,eng:periwinkle, ENV=marine}
+            Littorina littorea [species] {VERN=eng:common periwinkle,nld:gewone alikruik,eng:periwinkle, ENV=marine}
+            Littorina obtusata [species] {VERN=eng:dwarf winkle,nld:stompe alikruik,eng:smooth periwinkle, ENV=marine}
+            Littorina saxatilis [species] {VERN=eng:rough winkle,nld:ruwe alikruik,eng:rough periwinkle, ENV=marine}
               =Littorina tenebrosa [species]
         Naticidae [family]
           Euspira Agassiz, 1837 [genus]
-            Euspira catena [species] {VERN=nld:grote tepelhoren,nld:gewone tepelhoren,eng:large necklace-shell}
+            Euspira catena [species] {VERN=nld:grote tepelhoren,nld:gewone tepelhoren,eng:large necklace-shell, ENV=marine}
               =Natica catena [species]
-            Euspira nitida [species] {VERN=nld:glanzende tepelhoren,eng:common necklace-shell}
+            Euspira nitida [species] {VERN=nld:glanzende tepelhoren,eng:common necklace-shell, ENV=marine}
               =Euspira poliana [species]
           Policines [genus]
         Pomatiasidae [family]
@@ -2120,52 +2119,52 @@ Animalia [kingdom]
             Pomatias elegans (O. F. Müller, 1774) [species] {VERN=nld:geruite rondmondhoren, ENV=terrestrial}
         Rissoellidae [family]
           Rissoella [genus]
-            Rissoella diaphana [species] {VERN=nld:gewone dropslak}
+            Rissoella diaphana [species] {VERN=nld:gewone dropslak, ENV=marine}
               =Rissoa diaphana [species]
         Rissoidae [family]
           Rissoa [genus]
-            Rissoa membranacea [species] {VERN=nld:vliezig drijfhorentje,eng:thick-lipped spire-shell}
+            Rissoa membranacea [species] {VERN=nld:vliezig drijfhorentje,eng:thick-lipped spire-shell, ENV=marine}
         Triviidae [family]
           Trivia [genus]
-            Trivia arctica [species] {VERN=nld:ongevlekt koffieboontje,eng:northern cowrie}
-            Trivia monacha [species] {VERN=nld:gevlekte ribkaurie,nld:gevlekt koffieboontje,eng:spotted cowrie}
+            Trivia arctica [species] {VERN=nld:ongevlekt koffieboontje,eng:northern cowrie, ENV=marine}
+            Trivia monacha [species] {VERN=nld:gevlekte ribkaurie,nld:gevlekt koffieboontje,eng:spotted cowrie, ENV=marine}
         Turritellidae [family]
           Turritellinella Harzhauser & Landau, 2019 [genus]
-            Turritellinella tricarinata (Brocchi, 1814) [species] {VERN=nld:penhoren,eng:auger}
+            Turritellinella tricarinata (Brocchi, 1814) [species] {VERN=nld:penhoren,eng:auger, ENV=marine}
               =Turritella communis Risso, 1826 [species]
       Neogastropoda [order]
         Buccinidae [family]
           Buccinum [genus]
-            Buccinum undatum [species] {VERN=nld:wulk,eng:common whelk}
+            Buccinum undatum [species] {VERN=nld:wulk,eng:common whelk, ENV=marine}
           Colus [genus]
-            Colus gracilis [species] {VERN=nld:slanke noordhoren,eng:slender spindle-shell}
+            Colus gracilis [species] {VERN=nld:slanke noordhoren,eng:slender spindle-shell, ENV=marine}
           Neptunea [genus]
-            Neptunea antiqua [species] {VERN=nld:gewone noordhoren,nld:noordhoren,eng:red whelk}
+            Neptunea antiqua [species] {VERN=nld:gewone noordhoren,nld:noordhoren,eng:red whelk, ENV=marine}
         Conidae [family]
           Conus [genus]
             Conus mediterraneus [species]
               =Conus ventricosus [species]
-            Conus marmoreus [species] {VERN=nld:Conus marmoreus,eng:marbled cone}
+            Conus marmoreus [species] {VERN=eng:marbled cone, ENV=marine}
         Muricidae [family]
           Chicoreus [genus]
             Chicoreus ramosus [species]
           Bolinus [genus]
             Bolinus brandaris [species]
           Ocenebra [genus]
-            Ocenebra erinaceus [species] {VERN=nld:stekelhoren,eng:sting-winkle}
+            Ocenebra erinaceus [species] {VERN=nld:stekelhoren,eng:sting-winkle, ENV=marine}
               =Ocenebra erinacea [species]
         Nassariidae [family]
-          Nassarius [genus] {VERN=nld:fuikhoren}
-            Nassarius incrassatus [species] {VERN=nld:verdikte fuikhoren,eng:thick-lipped dog-whelk}
-            Nassarius pygmaeus [species] {VERN=nld:kleine fuikhoren,eng:dwarf dog-whelk}
-            Nassarius reticulatus [species] {VERN=nld:gevlochten fuikhoren,eng:netted dog-whelk}
+          Nassarius [genus] {VERN=nld:fuikhoren, ENV=marine}
+            Nassarius incrassatus [species] {VERN=nld:verdikte fuikhoren,eng:thick-lipped dog-whelk, ENV=marine}
+            Nassarius pygmaeus [species] {VERN=nld:kleine fuikhoren,eng:dwarf dog-whelk, ENV=marine}
+            Nassarius reticulatus [species] {VERN=nld:gevlochten fuikhoren,eng:netted dog-whelk, ENV=marine}
         Thaididae [family]
           Thais [genus]
-            Thais lapillus [species] {VERN=nld:purperslak}
+            Thais lapillus [species] {VERN=nld:purperslak, ENV=marine}
               =Nucella lapillus [species]
         Turridae [family]
           Oenopota [genus]
-            Oenopota turricula [species] {VERN=nld:trapgevel,nld:gewone trapgevel}
+            Oenopota turricula [species] {VERN=nld:trapgevel,nld:gewone trapgevel, ENV=marine}
               =Propebela turricula [species]
       Neotaenioglossa [order]
         Assimineidae [family]
@@ -2175,12 +2174,12 @@ Animalia [kingdom]
           Bithynia [genus] {VERN=nld:diepslak, ENV=freshwater}
             Bithynia leachii [species] {VERN=nld:kleine diepslak, ENV=freshwater}
             Bithynia tentaculata [species] {VERN=nld:grote diepslak,eng:common bithynia, ENV=freshwater}
-        Cypraeidae [family] {VERN=nld:kauri schelpen,eng:cowries, ENV=terrestrial}
-          Cypraea [genus] {ENV=terrestrial}
-            Cypraea pantherina [species] {VERN=nld:panter slak, ENV=terrestrial}
-            Cypraea tigris [species] {VERN=nld:tijgerkauri,eng:tiger cowry}
-            Cypraea annulus [species] {VERN=nld:ringkauri,eng:ring cowrie}
-            Cypraea moneta [species] {VERN=nld:geldkauri}
+        Cypraeidae [family] {VERN=nld:kauri schelpen,eng:cowries, ENV=marine}
+          Cypraea [genus] {ENV=marine}
+            Cypraea pantherina [species] {VERN=nld:panter slak, ENV=marine}
+            Cypraea tigris [species] {VERN=nld:tijgerkauri,eng:tiger cowry, ENV=marine}
+            Cypraea annulus [species] {VERN=nld:ringkauri,eng:ring cowrie, ENV=marine}
+            Cypraea moneta [species] {VERN=nld:geldkauri, ENV=marine}
               =Monetaria moneta [species]
         Hydrobiidae [family]
           Mercuria [genus]
@@ -2251,7 +2250,7 @@ Animalia [kingdom]
               =Fruticicola fruticum [species]
         Clausiliidae [family]
           Alinda [genus]
-            Alinda biplicata [species] {VERN=nld:grote clausilia}
+            Alinda biplicata [species] {VERN=nld:grote clausilia, ENV=terrestrial}
           Balea [genus]
             Balea perversa [species] {VERN=nld:slanke schorshoren,nld:schorshoren,eng:tree snail, ENV=terrestrial}
           Clausilia [genus] {VERN=nld:regenslak, ENV=terrestrial}
@@ -2311,8 +2310,8 @@ Animalia [kingdom]
           Pseudotrichia Schileyko, 1970 [genus]
             Pseudotrichia rubiginosa [species] {VERN=nld:oeverloofslak, ENV=terrestrial}
           Trochulus [genus]
-            Trochulus hispidus [species] {VERN=nld:gewone haarslak,nld:haarslak}
-              =Trichia hispida [species] {VERN=nld:gewone haarslak,eng:hairy snail, ENV=terrestrial}
+            Trochulus hispidus [species] {VERN=nld:gewone haarslak,nld:haarslak, eng:hairy snail, ENV=terrestrial}
+              =Trichia hispida [species] {VERN=nld:gewone haarslak}
         Limacidae [family] {ENV=terrestrial}
         Punctidae [family]
           Punctum [genus]
@@ -2373,10 +2372,10 @@ Animalia [kingdom]
     Scaphopoda [class]
       Dentaliida [order]
         Dentaliidae [family]
-          Dentalium [genus] {VERN=nld:olifantstand,eng:tooth shell}
-            Dentalium entale [species] {VERN=nld:gladde olifantstand,nld:stoottand}
+          Dentalium [genus] {VERN=nld:olifantstand,eng:tooth shell, ENV=marine}
+            Dentalium entale [species] {VERN=nld:gladde olifantstand,nld:stoottand, ENV=marine}
               =Antalis entalis [species]
-            Dentalium vulgare [species] {VERN=nld:zwakgeribde olifantstand,eng:grooved tusk-shell}
+            Dentalium vulgare [species] {VERN=nld:zwakgeribde olifantstand,eng:grooved tusk-shell, ENV=marine}
               =Antalis vulgaris [species]
   Bryozoa [phylum] {VERN=nld:mosdiertjes}
     Phylactolaemata [class]
