@@ -1421,6 +1421,11 @@ Animalia [kingdom]
             Mustelus asterias [species] {VERN=nld:gevlekte gladde haai,eng:starry smooth hound, ENV=marine}
             Mustelus mustelus [species] {VERN=nld:gladde haai,eng:common smooth hound, ENV=marine}
     Mammalia [class] {VERN=nld:zoogdier,eng:mammals}
+      Large mammal [unranked] {VERN=nld:groot zoogdier}
+      Medium mammal [unranked] {VERN=nld:middelgroot zoogdier}
+      Small mammal [unranked] {VERN=nld:klein zoogdier}
+      Large rodent [unranked] {VERN=nld:groot knaagdier}
+      Small rodent [unranked] {VERN=nld:klein knaagdier}
       Artiodactyla [order]
         Bovidae [family] {VERN=nld:holhoornigen,eng:bovids, GROUP=Game mammals}
           Bison [genus] {GROUP=Game mammals}
