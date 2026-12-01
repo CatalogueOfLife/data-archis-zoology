@@ -1,6 +1,9 @@
 Animalia [kingdom]
   Indeterminatus (indet.) [unranked] {VERN=nld:niet determineerbaar,eng:unidentified}
   Annelida [phylum]
+    Clitellata [class]
+      Crassiclitellata [order]
+        Lumbricidae [family] {VERN=nld:regenworm,eng:earthworm}
     Hirudinea [class] {VERN=nld:bloedzuigers,eng:leeches}
     Polychaeta [class] {VERN=nld:mariene borstelwormen,eng:marine bristle worms}
       Phyllodocida [order]
@@ -57,7 +60,7 @@ Animalia [kingdom]
           Hypoaspis [genus]
             Hypoaspis aculeifer [species]
             Hypoaspis nolli [species]
-        Eugamasidae [family]
+        Parasitidae [family]
           Pergamasus [genus]
             Pergamasus crassipes [species]
             Pergamasus vagabundus [species]
@@ -824,13 +827,13 @@ Animalia [kingdom]
           Xylodromus [genus]
             Xylodromus concinnus [species]
       Diptera [order] {VERN=nld:tweevleugeligen,nld:vliegen en muggen,eng:flies}
+        Cyclorrapha [unranked]
+          =Muscomorpha [unranked]
         Bibionidae [family] {VERN=nld:zwarte vliegen,eng:march flies and lovebugs}
         Brachycera [suborder]
         Calliphoridae [family]
           Protophormia [genus]
-            Protophormia terraenovae [species] {VERN=nld:blauwe keizervlieg,eng:northern blowfly}
-        Cyclorrapha [family]
-          =Muscomorpha [unranked]
+            Protophormia terraenovae [species] {VERN=nld:blauwe keizervlieg,eng:northern blowfly}        
         Nematocera [genus]
         Sepsidae [family] {VERN=nld:wappervliegen,eng:black scavenger flies}
       Hemiptera [order]
@@ -899,8 +902,6 @@ Animalia [kingdom]
           Porcellio [genus]
             Porcellio scaber [species] {VERN=nld:ruwe pissebed,eng:common rough woodlouse}
     Ostracoda [class] {VERN=nld:mosselkreeftjes,eng:seed shrimp}
-  Bacillariophyceae [class] {VERN=nld:Diatomeeën,eng:Diatom}
-    =Diatomeae [unranked]
   Chordata [phylum] {VERN=nld:gewervelde dieren}
     Pisces [unranked] {VERN=nld:vissen,eng:fishes}
     Actinopterygii [class]
@@ -1795,9 +1796,6 @@ Animalia [kingdom]
         Emydidae [family]
           Emys [genus]
             Emys orbicularis [species] {VERN=nld:europese moerasschildpad,eng:european pond turtle}
-  Clitellata [class]
-    Opisthopora [order]
-      Lumbricidae [family] {VERN=nld:regenworm,eng:earthworm}
   Cnidaria [phylum]
     Anthozoa [class] {VERN=nld: bloemdieren}
     Hydrozoa [class] {VERN=nld:poliepen,nld:hydroïdpoliepen,eng:polyps}
@@ -2424,7 +2422,8 @@ Animalia [kingdom]
           Spongilla [genus]
             Spongilla lacustris [species]
 Protozoa [kingdom]
-  Lobosa [class]
-    Arcellinida [order]
-      Arcellidae [family]
-        Arcella [genus]
+  Amoebozoa [phylum]
+    Tubulinea [class]
+      Arcellinida [order]
+        Arcellidae [family]
+          Arcella [genus]
