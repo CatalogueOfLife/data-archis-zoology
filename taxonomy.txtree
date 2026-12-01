@@ -1,4 +1,5 @@
 Animalia [kingdom]
+  Indeterminatus (indet.) [unranked] {VERN=nld:niet determineerbaar,eng:unidentified}
   Annelida [phylum]
     Hirudinea [class] {VERN=nld:bloedzuigers,eng:leeches}
     Polychaeta [class] {VERN=nld:mariene borstelwormen,eng:marine bristle worms}
@@ -901,7 +902,6 @@ Animalia [kingdom]
   Bacillariophyceae [class] {VERN=nld:Diatomeeën,eng:Diatom}
     =Diatomeae [unranked]
   Chordata [phylum] {VERN=nld:gewervelde dieren}
-    Indeterminatus (Bot indet.) [unranked] {VERN=nld:niet determineerbaar bot,eng:unidentified bone}
     Pisces [unranked] {VERN=nld:vissen,eng:fishes}
     Actinopterygii [class]
       Acipenseriformes [order]
