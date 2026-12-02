@@ -1,5 +1,4 @@
-Animalia [kingdom]
-  Indeterminatus (indet.) [unranked] {VERN=nld:niet determineerbaar,eng:unidentified}
+Animalia [kingdom]  
   Annelida [phylum]
     Clitellata [class]
       Crassiclitellata [order]
@@ -899,8 +898,7 @@ Animalia [kingdom]
           Porcellio [genus]
             Porcellio scaber [species] {VERN=nld:ruwe pissebed,eng:common rough woodlouse}
     Ostracoda [class] {VERN=nld:mosselkreeftjes,eng:seed shrimp}
-  Chordata [phylum] {VERN=nld:gewervelde dieren}
-    Pisces [unranked] {VERN=nld:vissen,eng:fishes}
+  Chordata [phylum] {VERN=nld:gewervelde dieren}   
     Actinopterygii [class]
       Acipenseriformes [order]
         Acipenseridae [family]
@@ -1066,10 +1064,7 @@ Animalia [kingdom]
               =Lissotriton helveticus [species]
             Triturus vulgaris [species] {VERN=nld:gewone salamander,nld:kleine watersalamander,eng:smooth newt}
               =Lissotriton vulgaris [species]
-    Aves [class] {VERN=nld:vogels,eng:birds}
-      Aves (groot) [unranked] {VERN=nld:grote vogels,eng:large birds}
-      Aves (middelgroot) [unranked] {VERN=nld:middelgrote vogels,eng:medium birds}
-      Aves (klein) [unranked] {VERN=nld:kleine vogels,eng:small birds}
+    Aves [class] {VERN=nld:vogels,eng:birds}   
       Accipitriformes [order] {GROUP=Wild birds}
         Accipitridae [family] {VERN=nld:sperwers,eng:hawks and eagles, GROUP=Wild birds}
           Aquila [genus]
@@ -1423,11 +1418,7 @@ Animalia [kingdom]
           Mustelus [genus]
             Mustelus asterias [species] {VERN=nld:gevlekte gladde haai,eng:starry smooth hound, ENV=marine}
             Mustelus mustelus [species] {VERN=nld:gladde haai,eng:common smooth hound, ENV=marine}
-    Mammalia [class] {VERN=nld:zoogdier,eng:mammals}
-      Mammalia (groot) [unranked] {VERN=nld:groot zoogdier,eng:large mammal}
-      Mammalia (middelgroot) [unranked] {VERN=nld:middelgroot zoogdier,eng: medium mammal}
-      Mammalia (klein) [unranked] {VERN=nld:klein zoogdier,eng: small mammal}
-      Mammalia (zeezoogdier) [unranked] {VERN=nld:zeezoogdier,eng:sea mammal, ENV=marine}
+    Mammalia [class] {VERN=nld:zoogdier,eng:mammals}  
       Artiodactyla [order]
         Bovidae [family] {VERN=nld:holhoornigen,eng:bovids, GROUP=Game mammals}
           Bison [genus] {GROUP=Game mammals}
@@ -1590,7 +1581,6 @@ Animalia [kingdom]
           Mammuthus [genus] {VERN=nld:mammoet,eng:mammoth}
             Mammuthus primigenius [species] {VERN=nld:wolharige mammoet,eng:wooly mammoth}
       Rodentia [order] {VERN=nld:knaagdieren,eng:rodents}
-        Rodentia (klein) [unranked] {VERN=nld: klein knaagdier,eng:small rodent}
         Arvicolidae [family]
           Arvicola [genus] {VERN=nld:woelrat,nld:waterrat,eng:water vole}
             Arvicola sapidus [species] {VERN=nld:zuidelijke waterrat,eng:southwestern water vole}
@@ -1825,9 +1815,6 @@ Animalia [kingdom]
           Electra [genus]
             Electra pilosa [species] {VERN=nld:harig mosdiertje}
   Mollusca [phylum] {VERN=nld:weekdieren,eng:molluscs}
-    Mollusca (zoutwater) [unranked] {VERN=nld:marine mollusken,eng:marine molluscs, ENV=marine}
-    Mollusca (zoetwater) [unranked] {VERN=nld: zoetwater mollusken,eng:freshwater molluscs, ENV=freshwater}
-    Mollusca (land) [unranked] {VERN=nld:landslakken,eng:land molluscs, ENV=terrestrial}
     Bivalvia [class] {VERN=nld:tweekleppigen,eng:bivalves}
       Arcoida [order]
         Glycymerididae [family]
