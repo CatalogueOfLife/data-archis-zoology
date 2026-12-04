@@ -1,8 +1,4 @@
-      Large mammal [unranked] {VERN=nld:groot zoogdier}
-      Medium mammal [unranked] {VERN=nld:middelgroot zoogdier}
-      Small mammal [unranked] {VERN=nld:klein zoogdier}
-      Large rodent [unranked] {VERN=nld:groot knaagdier}
-      Small rodent [unranked] {VERN=nld:klein knaagdier}Animalia [kingdom]  
+Animalia [kingdom]
   Annelida [phylum]
     Clitellata [class]
       Crassiclitellata [order]
