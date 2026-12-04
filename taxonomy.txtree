@@ -1425,7 +1425,7 @@ Animalia [kingdom]
     Mammalia [class] {VERN=nld:zoogdier,eng:mammals}
       Large mammal [placeholder] {VERN=nld:groot zoogdier}
       Medium mammal [unranked] {VERN=nld:middelgroot zoogdier}
-      Small mammal [unranked] {VERN=nld:klein zoogdier}
+      Small mammal [order] {VERN=nld:klein zoogdier}
       Artiodactyla [order]
         Bovidae [family] {VERN=nld:holhoornigen,eng:bovids, GROUP=Game mammals}
           Bison [genus] {GROUP=Game mammals}
