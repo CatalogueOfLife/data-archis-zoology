@@ -901,7 +901,8 @@ Animalia [kingdom]
           Porcellio [genus]
             Porcellio scaber [species] {VERN=nld:ruwe pissebed,eng:common rough woodlouse}
     Ostracoda [class] {VERN=nld:mosselkreeftjes,eng:seed shrimp}
-  Chordata [phylum] {VERN=nld:gewervelde dieren}   
+  Chordata [phylum] {VERN=nld:gewervelde dieren}
+    Pisces [unranked] {NT=other, VERN=nld:vissen,eng:fishes}
     Actinopterygii [class]
       Acipenseriformes [order]
         Acipenseridae [family]
@@ -1423,9 +1424,9 @@ Animalia [kingdom]
             Mustelus asterias [species] {VERN=nld:gevlekte gladde haai,eng:starry smooth hound, ENV=marine}
             Mustelus mustelus [species] {VERN=nld:gladde haai,eng:common smooth hound, ENV=marine}
     Mammalia [class] {VERN=nld:zoogdier,eng:mammals}
-      Large mammal [placeholder] {VERN=nld:groot zoogdier}
-      Medium mammal [unranked] {VERN=nld:middelgroot zoogdier}
-      Small mammal [order] {VERN=nld:klein zoogdier}
+      Large mammal [unranked] {NT=other, VERN=nld:groot zoogdier}
+      Medium mammal [unranked] {NT=other, VERN=nld:middelgroot zoogdier}
+      Small mammal [unranked] {NT=other, VERN=nld:klein zoogdier}
       Artiodactyla [order]
         Bovidae [family] {VERN=nld:holhoornigen,eng:bovids, GROUP=Game mammals}
           Bison [genus] {GROUP=Game mammals}
@@ -1588,9 +1589,8 @@ Animalia [kingdom]
           Mammuthus [genus] {VERN=nld:mammoet,eng:mammoth}
             Mammuthus primigenius [species] {VERN=nld:wolharige mammoet,eng:wooly mammoth}
       Rodentia [order] {VERN=nld:knaagdieren,eng:rodents}
-        Large rodent [placeholder] {VERN=nld:groot knaagdier}
-        Small_rodent [unranked] {VERN=nld:klein knaagdier}
-        Small rodent [family] {VERN=nld:klein knaagdier}
+        Large rodent [unranked] {NT=other,VERN=nld:groot knaagdier}
+        Small_rodent [unranked] {NT=other,VERN=nld:klein knaagdier}
         Arvicolidae [family]
           Arvicola [genus] {VERN=nld:woelrat,nld:waterrat,eng:water vole}
             Arvicola sapidus [species] {VERN=nld:zuidelijke waterrat,eng:southwestern water vole}
