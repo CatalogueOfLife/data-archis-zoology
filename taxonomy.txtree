@@ -1068,7 +1068,10 @@ Animalia [kingdom]
               =Lissotriton helveticus [species]
             Triturus vulgaris [species] {VERN=nld:gewone salamander,nld:kleine watersalamander,eng:smooth newt}
               =Lissotriton vulgaris [species]
-    Aves [class] {VERN=nld:vogels,eng:birds}   
+    Aves [class] {VERN=nld:vogels,eng:birds}
+      Large bird [unranked] {NT=other,VERN=nld:grote vogels}
+      Medium bird [unranked] {NT=other,VERN=nld:middelgrote vogels}
+      Small bird [unranked] {NT=other,VERN=nld:kleine vogels}
       Accipitriformes [order] {GROUP=Wild birds}
         Accipitridae [family] {VERN=nld:sperwers,eng:hawks and eagles, GROUP=Wild birds}
           Aquila [genus]
@@ -1427,6 +1430,7 @@ Animalia [kingdom]
       Large mammal [unranked] {NT=other, VERN=nld:groot zoogdier}
       Medium mammal [unranked] {NT=other, VERN=nld:middelgroot zoogdier}
       Small mammal [unranked] {NT=other, VERN=nld:klein zoogdier}
+      Marine mammal [unranked] {NT=other, VERN=nld:zeezoogdier, ENV=marine}
       Artiodactyla [order]
         Bovidae [family] {VERN=nld:holhoornigen,eng:bovids, GROUP=Game mammals}
           Bison [genus] {GROUP=Game mammals}
@@ -1825,6 +1829,9 @@ Animalia [kingdom]
           Electra [genus]
             Electra pilosa [species] {VERN=nld:harig mosdiertje}
   Mollusca [phylum] {VERN=nld:weekdieren,eng:molluscs}
+    Marine mollusc [unranked] {NT=other,VERN=nld:marine mollusken, ENV=marine}
+    Freshwater mollusc [unranked] {NT=other,VERN=nld: zoetwater mollusken, ENV=freshwater}
+    Terrestrial mollusc [unranked] {NT=other,VERN=nld:landslakken, ENV=terrestrial}
     Bivalvia [class] {VERN=nld:tweekleppigen,eng:bivalves}
       Arcoida [order]
         Glycymerididae [family]
