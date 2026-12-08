@@ -1828,9 +1828,9 @@ Animalia [kingdom]
           Electra [genus]
             Electra pilosa [species] {VERN=nld:harig mosdiertje}
   Mollusca [phylum] {VERN=nld:weekdieren,eng:molluscs}
-    Marine mollusc [unranked] {NT=other,VERN=nld:marine mollusken, ENV=marine}
-    Freshwater mollusc [unranked] {NT=other,VERN=nld: zoetwater mollusken, ENV=freshwater}
-    Terrestrial mollusc [unranked] {NT=other,VERN=nld:landslakken, ENV=terrestrial}
+    Marine mollusc [unranked] {NT=other, VERN=nld:marine mollusken, ENV=marine}
+    Freshwater mollusc [unranked] {NT=other, VERN=nld: zoetwater mollusken, ENV=freshwater}
+    Terrestrial mollusc [unranked] {NT=other, VERN=nld:landslakken, ENV=terrestrial}
     Bivalvia [class] {VERN=nld:tweekleppigen,eng:bivalves}
       Arcoida [order]
         Glycymerididae [family]
