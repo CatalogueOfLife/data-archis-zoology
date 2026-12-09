@@ -902,6 +902,9 @@ Animalia [kingdom]
             Porcellio scaber [species] {VERN=nld:ruwe pissebed,eng:common rough woodlouse}
     Ostracoda [class] {VERN=nld:mosselkreeftjes,eng:seed shrimp}
   Chordata [phylum] {VERN=nld:gewervelde dieren}
+    Vertebrata [subphylum]
+      Gnathostomata [infraphylum]
+        Fish [unranked] {NT=other, VERN=nld:vis}
     Actinopterygii [class]
       Acipenseriformes [order]
         Acipenseridae [family]
