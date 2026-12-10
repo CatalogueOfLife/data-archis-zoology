@@ -1799,37 +1799,37 @@ Animalia [kingdom]
             Emydidae [family]
               Emys [genus]
                 Emys orbicularis [species] {VERN=nld:europese moerasschildpad,eng:european pond turtle}
-    Cnidaria [phylum]
-      Anthozoa [class] {VERN=nld: bloemdieren}
-      Hydrozoa [class] {VERN=nld:poliepen,nld:hydroïdpoliepen,eng:polyps}
-        Filifera [order]
-          Hydractiniidae [family]
-            Hydractinia [genus]
-              Hydractinia echinata [species]
-    Echinodermata [phylum]
-      Echinoidea [class] {VERN=nld:zee-egels,eng:sea-urchins}
-        Clypeasteroida [order]
-          Fibulariidae [family]
-            Echinocyamus [genus]
-              Echinocyamus pusillus [species]
-        Spantagoida [order]
-          Echinothuridae [family]
-            Echinocardium [genus]
-              Echinocardium cordatum [species] {VERN=nld:hartvormige zeeklit,eng:sea potato}
-      Ophiuroidea [class] {VERN=nld:slangsterren,eng:brittle stars}
-        Ophiurida [order]
-          Ophiuridae [family]
-            Ophiura [genus] {VERN=nld:slangster}
-    Ectoprocta [phylum]
-      Gymnolaemata [class]
-        Cheilostomatida [order]
-          Candidae [family]
-            Scrupocellaria [genus]
-          Electridae [family]
-            Conopeum [genus]
-              Conopeum reticulum (Linnaeus, 1767) [species] {VERN=nld:zeekantwerk}
-            Electra [genus]
-              Electra pilosa [species] {VERN=nld:harig mosdiertje}
+  Cnidaria [phylum]
+    Anthozoa [class] {VERN=nld: bloemdieren}
+    Hydrozoa [class] {VERN=nld:poliepen,nld:hydroïdpoliepen,eng:polyps}
+      Filifera [order]
+        Hydractiniidae [family]
+          Hydractinia [genus]
+            Hydractinia echinata [species]
+   Echinodermata [phylum]
+    Echinoidea [class] {VERN=nld:zee-egels,eng:sea-urchins}
+      Clypeasteroida [order]
+        Fibulariidae [family]
+          Echinocyamus [genus]
+            Echinocyamus pusillus [species]
+       Spantagoida [order]
+        Echinothuridae [family]
+          Echinocardium [genus]
+            Echinocardium cordatum [species] {VERN=nld:hartvormige zeeklit,eng:sea potato}
+    Ophiuroidea [class] {VERN=nld:slangsterren,eng:brittle stars}
+      Ophiurida [order]
+        Ophiuridae [family]
+          Ophiura [genus] {VERN=nld:slangster}
+  Ectoprocta [phylum]
+    Gymnolaemata [class]
+      Cheilostomatida [order]
+        Candidae [family]
+          Scrupocellaria [genus]
+        Electridae [family]
+          Conopeum [genus]
+            Conopeum reticulum (Linnaeus, 1767) [species] {VERN=nld:zeekantwerk}
+          Electra [genus]
+            Electra pilosa [species] {VERN=nld:harig mosdiertje}
   Mollusca [phylum] {VERN=nld:weekdieren,eng:molluscs}
     Marine mollusc [unranked] {NT=other, VERN=nld:mariene mollusken,nld:zeeschelpen ENV=marine}
     Freshwater mollusc [unranked] {NT=other, VERN=nld:zoetwater mollusken,nld:zoetwaterslakken ENV=freshwater}
