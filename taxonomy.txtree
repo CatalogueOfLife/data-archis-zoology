@@ -1033,772 +1033,772 @@ Animalia [kingdom]
             Cyclopteridae [family]
               Cyclopterus [genus]
                 Cyclopterus lumpus [species] {VERN=nld:snotolf,eng:lumpsucker, ENV=marine}
-      Amphibia [class] {VERN=nld:amfibieën,eng:amphibians}
-        Anura [order] {VERN=nld:kikkers en padden,eng:frogs and toads}
-          Bufonidae [family] {VERN=nld:echte padden,eng:true toads}
-            Bufo [genus] {VERN=nld:pad,eng:toad}
-              Bufo bufo [species] {VERN=nld:gewone pad,eng:common toad}
-              Bufo calamita [species] {VERN=nld:duinpad,nld:rugstreeppad,eng:natterjack toad}
-              Bufo viridis [species] {VERN=nld:groene pad,eng:european green toad}
-          Discoglossidae [family]
-            Bombina [genus]
-              Bombina bombina [species] {VERN=nld:roodbuikvuurpad,eng:fire bellied toad}
-              Bombina variegata [species] {VERN=nld:geelbuikvuurpad,eng:yellow bellied toad}
-          Hylidae [family]
-            Hyla [genus]
-              Hyla arborea [species] {VERN=nld:boomkikvors,nld:boomkikker,eng:tree frog}
-          Pelobatidae [family]
-            Pelobates [genus]
-              Pelobates fuscus [species] {VERN=nld:knoflookpad,eng:common spadefoot}
-          Ranidae [family] {VERN=nld:kikvorsen,nld:echte kikkers,eng:frogs}
-            Pelophylax [genus]
-            Rana [genus] {VERN=nld:kikker,eng:frog}
-              Rana arvalis [species] {VERN=nld:heikikvors,nld:heikikker,eng:moor frog}
-              Rana dalmatina [species] {VERN=nld:springkikvors,nld:springkikker,eng:agile frog}
-              Rana esculenta [species] {VERN=nld:groene kikvors,nld:bastaardkikker,eng:green frog}
-              Rana ridibunda [species] {VERN=nld:meerkikvors,nld:meerkikker,eng:lake frog}
-              Rana temporaria [species] {VERN=nld:bruine kikvors,eng:grass frog,nld:bruine kikker,eng:common frog}
-        Caudata [order]
-          Salamandridae [family] {VERN=nld:salamanders,eng:salamanders}
-            Salamandra [genus]
-              Salamandra salamandra [species] {VERN=nld:gevlekte landsalamander,nld:vuursalamander,eng:spotted salamander}
-            Triturus [genus]
-              Triturus alpestris [species] {VERN=nld:alpenwatersalamander,eng:alpine newt}
-                =Mesotriton alpestris [species]
-              Triturus cristatus [species] {VERN=nld:grote watersalamander,nld:kamsalamander,eng:warty newt}
-              Triturus helveticus [species] {VERN=nld:draadsalamander,nld:zwemvoetsalamander,nld:vinpootsalamander,eng:palmate newt}
-                =Lissotriton helveticus [species]
-              Triturus vulgaris [species] {VERN=nld:gewone salamander,nld:kleine watersalamander,eng:smooth newt}
-                =Lissotriton vulgaris [species]
-      Aves [class] {VERN=nld:vogels,eng:birds}
-        Large bird [unranked] {NT=other, VERN=nld:grote vogels}
-        Medium bird [unranked] {NT=other, VERN=nld:middelgrote vogels}
-        Small bird [unranked] {NT=other, VERN=nld:kleine vogels}
-        Accipitriformes [order] {GROUP=Wild birds}
-          Accipitridae [family] {VERN=nld:sperwers,eng:hawks and eagles, GROUP=Wild birds}
-            Aquila [genus]
-              Aquila chrysaetos [species] {VERN=nld:steenarend,eng:golden eagle, GROUP=Wild birds}
-            Circus [genus] {VERN=nld:kiekendief,eng:harrier, GROUP=Wild birds}
-              Circus cyaneus [species] {VERN=nld:blauwe kiekendief,eng:hen harrier, GROUP=Wild birds}
-              Circus aeruginosus [species] {VERN=nld:bruine kiekendief,eng:marsh harrier, GROUP=Wild birds}
-            Accipiter [genus]
-              Accipiter gentilis [species] {VERN=nld:havik,eng:goshawk, GROUP=Wild birds}
-              Accipiter nisus [species] {VERN=nld:sperwer,eng:sparrow hawk, GROUP=Wild birds}
-            Aegypius [genus]
-              Aegypius monachus [species] {VERN=nld:monniksgier,eng:black vulture, GROUP=Wild birds}
-            Buteo [genus] {VERN=nld:buizerds,eng:buzzards, GROUP=Wild birds}
-              Buteo buteo [species] {VERN=nld:buizerd,eng:buzzard, GROUP=Wild birds}
-              Buteo lagopus [species] {VERN=nld:ruigpootbuizerd,eng:rough-legged buzzard, GROUP=Wild birds}
-            Gyps [genus]
-              Gyps fulvus [species] {VERN=nld:vale gier,eng:griffon vulture, GROUP=Wild birds}
-            Haliaeetus [genus]
-              Haliaeetus albicilla [species] {VERN=nld:zeearend,eng:white tailed eagle, GROUP=Wild birds}
-            Milvus [genus] {VERN=nld:wouw,eng:kite, GROUP=Wild birds}
-        Anseriformes [order]
-          Anatidae [family] {VERN=nld:eendachtigen,eng:ducks and geese, GROUP=Wild birds}
-            Anas [genus] {VERN=nld:echte zwemeenden, GROUP=Wild birds}
-              Anas acuta [species] {VERN=nld:pijlstaart,eng:pintail, GROUP=Wild birds}
-              Anas clypeata [species] {VERN=nld:slobeend,eng:shoveler, GROUP=Wild birds}
-              Anas crecca [species] {VERN=nld:wintertaling,eng:teal, GROUP=Wild birds}
-              Anas penelope [species] {VERN=nld:smient,eng:wigeon, GROUP=Wild birds}
-                =Mareca penelope [species]
-              Anas platyrhynchos [species] {VERN=nld:wilde eend,eng:mallard, GROUP=Wild birds}
-                Anas platyrhynchos domesticus [subspecies] {VERN=nld:eend,nld:soepeend,nld:tamme eend,eng:domestic mallard, GROUP=Domestic fowl}
-              Anas querquedula [species] {VERN=nld:zomertaling,eng:garganey, GROUP=Wild birds}
-              Anas strepera [species] {VERN=nld:krakeend,eng:gadwall, GROUP=Wild birds}
-            Anatinae [subfamily] {VERN=nld:gondeleenden,nld:duikeenden,eng:dabbling ducks, GROUP=Wild birds}
-            Anserinae [subfamily] {VERN=nld:gansachtigen,eng:geese, GROUP=Wild birds}
-            Anser [genus] {VERN=nld:gans,eng:goose, GROUP=Wild birds}
-              Anser albifrons [species] {VERN=nld:kolgans,eng:white fronted goose, GROUP=Wild birds}
-              Anser anser [species] {VERN=nld:grauwe gans,eng:greylag goose, GROUP=Wild birds}
-                Anser anser domesticus [subspecies] {VERN=nld:gans,nld:soepgans,nld:huisgans,eng:domestic goose, GROUP=Domestic fowl}
-              Anser brachyrhynchus [species] {VERN=nld:kleine rietgans,eng:pink footed goose, GROUP=Wild birds}
-              Anser fabalis [species] {VERN=nld:rietgans,nld:taigarietgans,eng:bean goose, GROUP=Wild birds}
-            Aythya [genus] {VERN=nld:duikeend,eng:aythya sp, GROUP=Wild birds}
-              Aythya ferina [species] {VERN=nld:tafeleend,eng:pochard, GROUP=Wild birds}
-              Aythya fuligula [species] {VERN=nld:kuifeend,eng:tufted duck, GROUP=Wild birds}
-              Aythya marila [species] {VERN=nld:toppereend,nld:topper,eng:scaup, GROUP=Wild birds}
-            Branta [genus] {VERN=nld:brandgans,nld:rotgans,eng:black geese, GROUP=Wild birds}
-              Branta bernicla [species] {VERN=nld:rotgans,eng:brent goose, GROUP=Wild birds}
-              Branta leucopsis [species] {VERN=nld:brandgans,eng:barnacle goose, GROUP=Wild birds}
-            Bucephala [genus]
-              Bucephala clangula [species] {VERN=nld:brilduiker,eng:goldeneye, GROUP=Wild birds}
-            Clangula [genus]
-              Clangula hyemalis [species] {VERN=nld:ijseend,eng:long tailed duck, GROUP=Wild birds}
-            Cygnus [genus] {VERN=nld:zwaan,eng:swan, GROUP=Wild birds}
-              Cygnus bewickii [species] {VERN=nld:kleine zwaan,eng:bewicks swan, GROUP=Wild birds}
-              Cygnus cygnus [species] {VERN=nld:wilde zwaan,eng:whooper swan, GROUP=Wild birds}
-              Cygnus olor [species] {VERN=nld:knobbelzwaan,eng:mute swan, GROUP=Wild birds}
-                Cygnus olor domesticus [subspecies] {VERN=nld:tamme zwaan,eng:domestic mute swan}
-            Melanitta [genus] {VERN=nld:zeeëend,eng:scoter, GROUP=Wild birds}
-              Melanitta fusca [species] {VERN=nld:grote zee-eend,eng:velvet scoter, GROUP=Wild birds}
-              Melanitta nigra [species] {VERN=nld:zwarte zee-eend,eng:common scoter, GROUP=Wild birds}
-            Mergus [genus] {VERN=nld:zaagbekken, GROUP=Wild birds}
-              Mergus albellus [species] {VERN=nld:nonnetje,eng:smew, GROUP=Wild birds}
-                =Mergellus albellus [species]
-              Mergus merganser [species] {VERN=nld:grote zaagbek,eng:goosander, GROUP=Wild birds}
-              Mergus serrator [species] {VERN=nld:middelste zaagbek,eng:red breasted merganser, GROUP=Wild birds}
-            Netta [genus]
-              Netta rufina [species] {VERN=nld:krooneend,eng:red crested pochard, GROUP=Wild birds}
-            Somateria [genus]
-              Somateria mollissima [species] {VERN=nld:eidereend,eng:eider, GROUP=Wild birds}
-            Tadorna [genus]
-              Tadorna tadorna [species] {VERN=nld:bergeend,eng:shelduck, GROUP=Wild birds}
-        Apodiformes [order]
-          Apodidae [family]
-            Apus [genus] {VERN=nld:gierzwaluwen,eng:swifts, GROUP=Wild birds}
-              Apus apus [species] {VERN=nld:gierzwaluw,eng:swift, GROUP=Wild birds}
-        Charadriiformes [order]
-          Alcidae [family]
-            Alca [genus]
-              Alca torda [species] {VERN=nld:alk,eng:razorbill, GROUP=Wild birds}
-            Pinguinus [genus]
-              Pinguinus impennis [species] {VERN=nld:reuzenalk,eng:great auk, GROUP=Wild birds}
-            Uria [genus]
-              Uria aalge [species] {VERN=nld:zeekoet,eng:guillemot, GROUP=Wild birds}
-          Charadriidae [family] {VERN=nld:plevieren,eng:plovers, GROUP=Wild birds}
-            Charadrius [genus] {VERN=nld:plevier,eng:plover, GROUP=Wild birds}
-              Charadrius dubius [species] {VERN=nld:kleine plevier,eng:little ringed plover, GROUP=Wild birds}
-              Charadrius hiaticula [species] {VERN=nld:bontbekplevier,eng:ringed plover, GROUP=Wild birds}
-            Pluvialis [genus] {VERN=nld:plevier,eng:plover, GROUP=Wild birds}
-              Pluvialis apricarius [species] {VERN=nld:goudplevier,eng:golden plover, GROUP=Wild birds}
-                =Pluvialis apricaria [species]
-              Pluvialis squatarola [species] {VERN=nld:zilverplevier,eng:grey plover, GROUP=Wild birds}
-            Vanellus [genus]
-              Vanellus vanellus [species] {VERN=nld:kievit,eng:lapwing, GROUP=Wild birds}
-          Haematopodidae [family]
-            Haematopus [genus]
-              Haematopus ostralegus [species] {VERN=nld:scholekster,eng:oystercatcher, GROUP=Wild birds}
-          Laridae [family]
-            Chlidonias [genus]
-              Chlidonias niger [species] {VERN=nld:zwarte stern,eng:Black tern, GROUP=Wild birds}
-            Larus [genus] {VERN=nld:meeuw,eng:gull, GROUP=Wild birds}
-              Larus argentatus [species] {VERN=nld:zilvermeeuw,eng:herring gull, GROUP=Wild birds}
-              Larus canus [species] {VERN=nld:stormmeeuw,eng:common gull, GROUP=Wild birds}
-              Larus fuscus Linnaeus, 1758 [species] {VERN=nld:kleine mantelmeeuw,eng:lesser blackbacked gull, GROUP=Wild birds}
-              Larus hyperboreus [species] {VERN=nld:grote burgemeester,eng:glaucous gull, GROUP=Wild birds}
-              Larus marinus [species] {VERN=nld:grote mantelmeeuw,eng:great blackbacked gull, GROUP=Wild birds}
-              Larus ridibundus [species] {VERN=nld:kokmeeuw,eng:black-headed gull, GROUP=Wild birds}
-                =Chroicocephalus ridibundus [species]
-            Rissa [genus]
-              Rissa tridactyla [species] {VERN=nld:drieteenmeeuw,eng:kittiwake, GROUP=Wild birds}
-            Sterna [genus] {VERN=nld:stern,eng:tern, GROUP=Wild birds}
-              Sterna paradisaea [species] {VERN=nld:noordse stern,eng:arctic tern, GROUP=Wild birds}
-              Sterna hirundo [species] {VERN=nld:visdief,eng:common tern, GROUP=Wild birds}
-            Thalasseus [genus]
-              Thalasseus sandvicensis [species] {VERN=nld:grote stern, GROUP=Wild birds}
-          Recurvirostridae [family] {VERN=nld:kluten,eng:recurvirostridae, GROUP=Wild birds}
-            Recurvirostra [genus]
-              Recurvirostra avosetta [species] {VERN=nld:kluut,eng:avocet, GROUP=Wild birds}
-          Scolopacidae [family] {VERN=nld:snipachtigen,nld:strandlopers,eng:scolopacidae, GROUP=Wild birds}
-            Calidris [genus] {VERN=eng:stint,nld:strandloper,eng:sandpiper, GROUP=Wild birds}
-              Calidris alpina [species] {VERN=nld:bonte strandloper,eng:dunlin, GROUP=Wild birds}
-              Calidris canutus [species] {VERN=nld:kanoetstrandloper,nld:kanoet,eng:knot, GROUP=Wild birds}
-              Calidris minuta [species] {VERN=nld:kleine strandloper,eng:little stint, GROUP=Wild birds}
-              Calidris temminckii [species] {VERN=nld:Temmincks strandloper,eng:Temminck's stint, GROUP=Wild birds}
-            Gallinago [genus]
-              Gallinago gallinago [species] {VERN=nld:watersnip,eng:snipe, GROUP=Wild birds}
-              Gallinago media [species] {VERN=nld:poelsnip,eng:great snipe, GROUP=Wild birds}
-            Limosa [genus] {VERN=nld:grutto,nld:rosse grutto,eng:godwit, GROUP=Wild birds}
-              Limosa lapponica [species] {VERN=nld:rosse grutto,eng:bar tailed godwit, GROUP=Wild birds}
-              Limosa limosa [species] {VERN=nld:grutto,eng:black tailed godwit, GROUP=Wild birds}
-            Lymnocryptes [genus]
-              Lymnocryptes minimus [species] {VERN=nld:bokje,eng:jack snipe, GROUP=Wild birds}
-            Numenius [genus] {VERN=nld:wulpen,eng:curlews, GROUP=Wild birds}
-              Numenius arquata [species] {VERN=nld:wulp,eng:curlew, GROUP=Wild birds}
-              Numenius phaeopus [species] {VERN=nld:regenwulp,eng:whimbrel, GROUP=Wild birds}
-            Philomachus [genus]
-              Philomachus pugnax [species] {VERN=nld:kemphaan,eng:ruff, GROUP=Wild birds}
-                =Calidris pugnax [species]
-            Scolopax [genus]
-              Scolopax rusticola [species] {VERN=nld:houtsnip,eng:woodcock, GROUP=Wild birds}
-            Tringa [genus] {VERN=nld:ruiterachtige,eng:sandpiper, GROUP=Wild birds}
-              Tringa totanus [species] {VERN=nld:tureluur,eng:redshank, GROUP=Wild birds}
-          Stercorariidae [family]
-            Stercorarius [genus]
-              Stercorarius parasiticus [species] {VERN=nld:kleine jager,eng:arctic skua, GROUP=Wild birds}
-              Stercorarius pomarinus [species] {VERN=nld:middelste jager,eng:pomarine jaeger, GROUP=Wild birds}
-                =Arvicolinae [unranked]
-              Stercorarius skua [species] {VERN=nld:grote jager,eng:great skua, GROUP=Wild birds}
-        Ciconiiformes [order]
-          Ciconiidae [family]
-            Ciconia [genus]
-              Ciconia ciconia [species] {VERN=nld:ooievaar,eng:white stork, GROUP=Wild birds}
-              Ciconia nigra [species] {VERN=nld:zwarte ooievaar,eng:black stork, GROUP=Wild birds}
-          Threskiornithidae [family]
-            Platalea [genus]
-              Platalea leucorodia [species] {VERN=nld:lepelaar,eng:spoonbill, GROUP=Wild birds}
-        Columbiformes [order]
-          Columbidae [family]
-            Columba [genus] {VERN=eng:dove,nld:duif,eng:pigeon, GROUP=Wild birds}
-              Columba livia [species] {VERN=nld:duif,nld:huisduif,nld:stadsduif,eng:domestic pigeon, GROUP=Domestic fowl}
-              Columba oenas [species] {VERN=nld:holenduif,eng:stock dove, GROUP=Wild birds}
-              Columba palumbus [species] {VERN=nld:houtduif,eng:woodpigeon, GROUP=Wild birds}
-            Streptopelia [genus]
-              Streptopelia turtur [species] {VERN=nld:tortelduif,nld:zomertortel,eng:turtle dove, GROUP=Wild birds}
-        Falconiformes [order] {GROUP=Wild birds}
-          Falconidae [family]
-            Falco [genus] {VERN=nld:valk,eng:falcon, GROUP=Wild birds}
-              Falco peregrinus [species] {VERN=nld:slechtvalk,eng:peregrine, GROUP=Wild birds}
-              Falco subbuteo [species] {VERN=nld:boomvalk,eng:hobby, GROUP=Wild birds}
-              Falco tinnunculus [species] {VERN=nld:torenvalk,eng:kestrel, GROUP=Wild birds}
-        Galliformes [order] {VERN=nld:hoenderachtigen,eng:fowllike birds, GROUP=Wild birds}
-          Phasianidae [family] {VERN=nld:hoenders}
-            Coturnix [genus]
-              Coturnix coturnix [species] {VERN=nld:kwartel,eng:quail, GROUP=Wild birds}
-            Fulica [genus]
-              Fulica atra [species] {VERN=nld:meerkoet,eng:coot, GROUP=Wild birds}
-            Gallinula [genus]
-              Gallinula chloropus [species] {VERN=nld:waterhoen,eng:moorhen, GROUP=Wild birds}
-            Gallus Brisson, 1760 [genus]
-              Gallus gallus [species]
-                Gallus gallus domesticus [subspecies] {VERN=nld:kip,nld:huishoen,eng:domestic fowl, GROUP=Domestic fowl}
-            Lyrurus [genus]
-              Lyrurus tetrix [species] {VERN=nld:korhoen,eng:black grouse, GROUP=Wild birds}
-                =Tetrao tetrix [species]
-            Meleagris [genus]
-              Meleagris gallopavo [species] {VERN=nld:kalkoen,eng:turkey, GROUP=Domestic fowl}
-            Pavo [genus]
-              Pavo cristata [species] {VERN=nld:pauw,eng:peafowl, GROUP=Domestic fowl}
-                =Pavo cristatus [species]
-            Perdix [genus]
-              Perdix perdix [species] {VERN=nld:patrijs,eng:partridge, GROUP=Wild birds}
-            Phasianus [genus]
-              Phasianus colchicus [species] {VERN=nld:fazant,eng:phaesant, GROUP=Wild birds}
-            Porzana [genus]
-              Porzana parva [species] {VERN=nld:klein waterhoen,eng:little crake, GROUP=Wild birds}
-        Gaviiformes [order]
-          Gaviidae [family]
-            Gavia [genus] {VERN=nld:duiker,eng:diver, GROUP=Wild birds}
-              Gavia arctica [species] {VERN=nld:parelduiker,eng:black throated diver, GROUP=Wild birds}
-              Gavia stellata [species] {VERN=nld:roodkeelduiker,eng:red throated diver, GROUP=Wild birds}
-        Gruiformes [order]
-          Gruidae [family]
-            Grus [genus]
-              Grus grus [species] {VERN=nld:kraanvogel,eng:crane, GROUP=Wild birds}
-          Otididae [family]
-            Otis [genus]
-              Otis tarda [species] {VERN=nld:grote trap,eng:great bustard, GROUP=Wild birds}
-          Rallidae [family] {VERN=nld:rallen en bleshoenders,nld:rallen,eng:rails, GROUP=Wild birds}
-            Rallus [genus]
-              Rallus aquaticus [species] {VERN=nld:waterral,eng:water rail, GROUP=Wild birds}
-        Passeriformes [order] {VERN=nld:zangvogels,eng:passeriformes, GROUP=Wild birds}
-          Alaudidae [family]
-            Alauda [genus]
-              Alauda arvensis [species] {VERN=nld:veldleeuwerik,eng:sand martin, GROUP=Wild birds}
-          Corvidae [family] {VERN=nld:kraaien,eng:corvids, GROUP=Wild birds}
-            Corvus [genus] {VERN=nld:kraaiachtige,eng:crows and ravens, GROUP=Wild birds}
-              Corvus corax [species] {VERN=nld:raaf,eng:raven, GROUP=Wild birds}
-              Corvus cornix [species] {VERN=nld:bonte kraai,eng:hooded crow, GROUP=Wild birds}
-              Corvus corone [species] {VERN=nld:bonte kraai,nld:zwarte kraai,eng:carrion crow, GROUP=Wild birds}
-              Corvus frugilegus [species] {VERN=nld:roek,eng:rook, GROUP=Wild birds}
-              Corvus monedula [species] {VERN=nld:kauw,eng:jackdaw, GROUP=Wild birds}
-            Garrulus Brisson 1760 [genus]
-              Garrulus glandarius [species] {VERN=nld:vlaamse gaai,nld:gaai,eng:jay, GROUP=Wild birds}
-            Pica Brisson 1760 [genus]
-              Pica pica [species] {VERN=nld:ekster,eng:magpie, GROUP=Wild birds}
-          Emberizidae [family]
-            Emberiza [genus] {VERN=nld:gorzen,eng:buntings, GROUP=Wild birds}
-              Emberiza schoeniclus [species] {VERN=nld:rietgors,eng:common reed bunting, GROUP=Wild birds}
-          Fringillidae [family] {VERN=nld:vinken,eng:finches, GROUP=Wild birds}
-            Carduelis [genus]
-              Carduelis cannabina [species] {VERN=nld:kneu,eng:linnet, GROUP=Wild birds}
-                =Linaria cannabina [species]
-              Carduelis carduelis [species] {VERN=nld:putter,eng:goldfinch, GROUP=Wild birds}
-            Fringilla [genus]
-              Fringilla coelebs [species] {VERN=nld:vink,eng:chaffinch, GROUP=Wild birds}
-            Pyrrhula [genus]
-              Pyrrhula pyrrhula [species] {VERN=nld:goudvink,eng:bullfinch, GROUP=Wild birds}
-          Hirundinidae [family]
-            Delichon [genus]
-              Delichon urbica [species] {VERN=nld:huiszwaluw,eng:house martin, GROUP=Wild birds}
-                =Delichon urbicum [species]
-          Motacillidae [family]
-            Motacilla [genus]
-              Motacilla flava [species] {VERN=nld:gele kwikstaart,eng:blue-headed wagtail, GROUP=Wild birds}
-          Muscicapidae [family]
-            Sylvia [genus] {VERN=nld:grasmusachtige,eng:warblers, GROUP=Wild birds}
-              Sylvia communis [species] {VERN=nld:grasmus,eng:whitethroat, GROUP=Wild birds}
-          Paridae [family] {VERN=nld:mezen,eng:tits, GROUP=Wild birds}
-            Parus [genus]
-              Parus major [species] {VERN=nld:koolmees,eng:great tit, GROUP=Wild birds}
-          Passeridae [family]
-            Passer Brisson 1760 [genus] {VERN=nld:mus,eng:sparrow, GROUP=Wild birds}
-              Passer domesticus [species] {VERN=nld:huismus,eng:house sparrow, GROUP=Wild birds}
-              Passer montanus [species] {VERN=nld:ringmus,eng:tree sparrow, GROUP=Wild birds}
-          Sturnidae [family]
-            Sturnus [genus]
-              Sturnus vulgaris [species] {VERN=nld:spreeuw,eng:starling, GROUP=Wild birds}
-          Turdidae [family]
-            Erithacus [genus]
-              Erithacus rubecula [species] {VERN=nld:roodborst,eng:robin, GROUP=Wild birds}
-            Turdus [genus] {VERN=nld:lijsterachtige,eng:thrush, GROUP=Wild birds}
-              Turdus iliacus [species] {VERN=nld:koperwiek,eng:redwing, GROUP=Wild birds}
-              Turdus merula [species] {VERN=nld:merel,eng:blackbird, GROUP=Wild birds}
-              Turdus philomelos [species] {VERN=nld:zanglijster,eng:song thrush, GROUP=Wild birds}
-              Turdus pilaris [species] {VERN=nld:kramsvogel,eng:fieldfare, GROUP=Wild birds}
-              Turdus viscivorus [species] {VERN=nld:grote lijster,eng:mistle thrush, GROUP=Wild birds}
-        Pelecaniformes [order]
-          Ardeidae [family] {VERN=nld:reigers,eng:herons and bitterns, GROUP=Wild birds}
-            Ardea [genus] {VERN=nld:reiger,eng:heron, GROUP=Wild birds}
-              Ardea cinerea [species] {VERN=nld:blauwe reiger,eng:grey heron, GROUP=Wild birds}
-              Ardea purpurea [species] {VERN=nld:purperreiger,eng:purple heron, GROUP=Wild birds}
-            Botaurus [genus]
-              Botaurus stellaris [species] {VERN=nld:roerdomp,eng:bittern, GROUP=Wild birds}
-            Egretta [genus]
-              Egretta alba [species] {VERN=nld:grote zilverreiger,eng:great white heron, GROUP=Wild birds}
-                =Casmerodius albus [species]
-              Egretta garzetta [species] {VERN=nld:kleine zilverreiger,eng:little egret, GROUP=Wild birds}
-            Nycticorax [genus]
-              Nycticorax nycticorax [species] {VERN=nld:kwak,eng:night heron, GROUP=Wild birds}
-          Pelecanidae [family]
-            Pelecanus [genus]
-              Pelecanus crispus [species] {VERN=nld:kroeskoppelikaan,eng:dalmatian pelican, GROUP=Wild birds}
-          Phalacrocoracidae [family]
-            Phalacrocorax [genus]
-              Phalacrocorax carbo [species] {VERN=nld:aalscholver,eng:cormorant, GROUP=Wild birds}
-              Phalacrocorax pygmeus [species] {VERN=nld:dwergaalscholver,eng:pygmy cormorant, GROUP=Wild birds}
-        Phoenicopteriformes [order]
-          Phoenicopteridae [family]
-            Phoenicopterus [genus]
-              Phoenicopterus ruber [species] {VERN=nld:flamingo,eng:greater flamingo, GROUP=Wild birds}
-                =Phoenicopterus roseus [species]
-        Piciformes [order]
-          Picidae [family]
-            Dendrocopos [genus]
-              Dendrocopos major [species] {VERN=nld:grote bonte specht,eng:great spotted woodpecker, GROUP=Wild birds}
-        Podicipediformes [order]
-          Podicipedidae [family]
-            Podiceps [genus]
-              Podiceps cristatus [species] {VERN=nld:fuut,eng:great crested grebe, GROUP=Wild birds}
-              Podiceps nigricollis [species] {VERN=nld:geoorde fuut,eng:black-necked Grebe, GROUP=Wild birds}
-            Tachybaptus [genus]
-              Tachybaptus ruficollis [species] {VERN=nld:dodaars,eng:little grebe, GROUP=Wild birds}
-        Procellariiformes [order]
-          Procellariidae [family] {VERN=nld:stormvogels,eng:shearwater, GROUP=Wild birds}
-            Pterodroma [genus] {VERN=nld:echte haaksnavelstormvogels,eng:gadfly petrels, GROUP=Wild birds}
-            Fulmarus [genus]
-              Fulmarus glacialis [species] {VERN=nld:noordse stormvogel,eng:fulma, GROUP=Wild birds}
-          Sulidae [family]
-            Sula [genus]
-              Sula bassana [species] {VERN=nld:Jan-van-gent,eng:gannet, GROUP=Wild birds}
-                =Morus bassanus [species]
-        Strigiformes [order] {GROUP=Wild birds}
-          Strigidae [family] {VERN=nld:uilen,eng:owls, GROUP=Wild birds}
-            Asio [genus]
-              Asio flammeus [species] {VERN=nld:velduil,eng:shorteared owl, GROUP=Wild birds}
-              Asio otus [species] {VERN=nld:ransuil,eng:longeared owl, GROUP=Wild birds}
-            Athene [genus]
-              Athene noctua [species] {VERN=nld:steenuil,eng:little owl, GROUP=Wild birds}
-            Bubo [genus]
-              Bubo bubo [species] {VERN=nld:oehoe,eng:eagle owl, GROUP=Wild birds}
-            Strix [genus]
-              Strix aluco [species] {VERN=nld:bosuil,eng:tawny owl, GROUP=Wild birds}
-            Tyto Billberg, 1828 [genus]
-              Tyto alba [species] {VERN=nld:kerkuil,eng:barn owl, GROUP=Wild birds}
-      Chondrichthyes [class] {VERN=nld:kraakbeenvissen,eng:cartilaginous fishes, ENV=marine}
-        Elasmobranchii [subclass] {VERN=nld:haaien en roggen, ENV=marine}
-        Lamniformes [order]
-          Alopiidae [family]
-            Alopias [genus]
-              Alopias vulpinus [species] {VERN=nld:voshaai,eng:common thresher, ENV=marine}
-        Rajiformes [order]
-          Dasyatidae [family]
-            Dasyatis Rafinesque, 1810 [genus]
-              Dasyatis pastinaca [species] {VERN=nld:pijlstaartrog,eng:sting ray, ENV=marine}
-          Rajidae [family] {VERN=nld:roggen,eng:skates and rays, ENV=marine}
-            Raja [genus]
-              Raja batis [species] {VERN=eng:common skate,nld:vleet,eng:flapper skate, ENV=marine}
-              Raja clavata [species] {VERN=nld:stekelrog,eng:thornback ray, ENV=marine}
-              Raja miraletus [species] {VERN=nld:bruine rog, ENV=marine}
-              Raja montagui [species] {VERN=nld:gevlekte rog,eng:spotted ray, ENV=marine}
-        Selachii [order]
-          Scyliorhinidae [family]
-            Scyliorhinus [genus]
-              Scyliorhinus canicula [species] {VERN=eng:lesser spotted dogfish,nld:hondshaai, ENV=marine}
-          Squalidae [family]
-            Squalus Linnaeus, 1758 [genus]
-              Squalus acanthias [species] {VERN=eng:spurdog,nld:doornhaai,eng:spiny dogfish, ENV=marine}
-          Squatinidae [family]
-            Squatina [genus]
-              Squatina squatina [species] {VERN=eng:monkfish,nld:zee-engel,eng:angel fish, ENV=marine}
-          Triakidae [family] {VERN=nld:ruwe en gladde haaien,eng:triakidae, ENV=marine}
-            Galeorhinus [genus]
-              Galeorhinus galeus [species] {VERN=nld:ruwe haai,eng:tope, ENV=marine}
-            Mustelus [genus]
-              Mustelus asterias [species] {VERN=nld:gevlekte gladde haai,eng:starry smooth hound, ENV=marine}
-              Mustelus mustelus [species] {VERN=nld:gladde haai,eng:common smooth hound, ENV=marine}
-      Mammalia [class] {VERN=nld:zoogdier,eng:mammals}
-        Large mammal [unranked] {NT=other, VERN=nld:groot zoogdier}
-        Medium mammal [unranked] {NT=other, VERN=nld:middelgroot zoogdier}
-        Small mammal [unranked] {NT=other, VERN=nld:klein zoogdier}
-        Marine mammal [unranked] {NT=other, VERN=nld:zeezoogdier, ENV=marine}
-        Artiodactyla [order]
-          Bovidae [family] {VERN=nld:holhoornigen,eng:bovids, GROUP=Game mammals}
-            Bison [genus] {GROUP=Game mammals}
-              Bison priscus [species] {VERN=nld:wisent,eng:european wisent, GROUP=Game mammals}
-            Bos [genus] {GROUP=Game mammals}
-              Bos primigenius [species] {VERN=nld:oerrund,nld:oeros,eng:aurochs, GROUP=Game mammals}
-              Bos taurus [species] {VERN=nld:rund,eng:cattle, GROUP=Domestic mammals}
-            Capra [genus]
-              Capra hircus [species] {VERN=nld:geit,eng:goat, GROUP=Domestic mammals}
-            Ovis [genus]
-              Ovis ammon [species] {VERN=eng:wild sheep,nld:moeflon,eng:mouflon, GROUP=Game mammals}
-              Ovis aries [species] {VERN=nld:Moeflon,nld:schaap,eng:sheep, GROUP=Domestic mammals}
-          Camelidae [family]
-            Camelus [genus]
-              Camelus bactrianus [species] {VERN=nld:kameel,eng:bactrian camel, GROUP=Domestic mammals}
-              Camelus dromedarius [species] {VERN=nld:dromedaris,eng:dromedary, GROUP=Domestic mammals}
-          Cervidae [family] {VERN=nld:herten,eng:deer, GROUP=Game mammals}
-            Alces [genus]
-              Alces alces [species] {VERN=nld:eland,eng:elk, GROUP=Game mammals}
-            Capreolus [genus]
-              Capreolus capreolus [species] {VERN=nld:ree,eng:roe deer, GROUP=Game mammals}
-            Cervus [genus]
-              Cervus elaphus [species] {VERN=nld:edelhert,eng:red deer, GROUP=Game mammals}
-            Dama [genus]
-              Dama dama [species] {VERN=nld:damhert,eng:fallow deer, GROUP=Game mammals}
-            Megaloceros [genus]
-              Megaloceros giganteus [species] {GROUP=Game mammals}
-            Rangifer [genus]
-              Rangifer tarandus [species] {VERN=nld:rendier,eng:reindeer, GROUP=Game mammals}
-          Hippopotamidae [family]
-            Hippopotamus [genus] {VERN=nld:nijlpaard,eng:hippopotamus}
-          Suidae [family]
-            Sus [genus]
-              Sus domesticus [species] {VERN=nld:varken,eng:pig, GROUP=Domestic mammals}
-              Sus scrofa [species] {VERN=nld:everzwijn,nld:wild zwijn,eng:wild boar, GROUP=Game mammals}
-        Carnivora [order] {VERN=nld:roofdieren,eng:carnivorans, GROUP=Game mammals}
-          Canidae [family] {GROUP=Game mammals}
-            Canis [genus] {GROUP=Game mammals}
-              Canis familiaris [species] {VERN=nld:hond,eng:dog, GROUP=Domestic mammals}
-              Canis lupus [species] {VERN=nld:wolf,eng:wolf, GROUP=Game mammals}
-            Vulpes [genus]
-              Vulpes vulpes [species] {VERN=nld:vos,eng:fox, GROUP=Game mammals}
-          Felidae [family] {VERN=nld:katten, GROUP=Game mammals}
-            Felis [genus]
-              Felis catus [species] {VERN=nld:kat,nld:huiskat,eng:cat, GROUP=Domestic mammals}
-              Felis silvestris [species] {VERN=nld:wilde kat,eng:cat, GROUP=Game mammals}
-            Lynx [genus]
-              Lynx lynx [species] {VERN=nld:lynx,eng:european lynx, GROUP=Game mammals}
-            Panthera [genus]
-              Panthera leo [species] {VERN=nld:leeuw,eng:lion, GROUP=Game mammals}
-          Mustelidae [family] {VERN=nld:marterachtigen,eng:mustelidae, GROUP=Game mammals}
-            Lutra [genus]
-              Lutra lutra (Linnaeus, 1758) [species] {VERN=nld:otter,eng:otter, GROUP=Game mammals}
-            Martes [genus] {VERN=nld:marter,eng:martens, GROUP=Game mammals}
-              Martes foina [species] {VERN=nld:steenmarter,eng:beach marten, GROUP=Game mammals}
-              Martes martes [species] {VERN=nld:boommarter,eng:pine marten, GROUP=Game mammals}
-            Meles [genus]
-              Meles meles [species] {VERN=nld:das,eng:badger, GROUP=Game mammals}
-            Mustela Linnaeus, 1758 [genus]
-              Mustela erminea [species] {VERN=eng:ermine,nld:hermelijn,eng:stoat, GROUP=Game mammals}
-              Mustela nivalis [species] {VERN=nld:wezel,eng:weasel, GROUP=Game mammals}
-              Mustela putorius [species] {VERN=nld:bunzing,eng:polecat, GROUP=Game mammals}
-                =Putorius putorius [species]
-                Mustela putorius furo [subspecies] {VERN=nld:fret,eng:ferret, GROUP=Domestic mammals}
-                  =Mustela furo [species]
-              Mustela lutreola [species] {VERN=nld:Europese nerts}
-          Phocidae [family] {VERN=nld:robben,nld:zeehondachtigen,eng:seals, ENV=marine}
-            Halichoerus [genus]
-              Halichoerus grypus [species] {VERN=nld:kegelrob,nld:grijze zeehond,eng:grey seal, ENV=marine}
-            Phoca [genus]
-              Phoca vitulina [species] {VERN=nld:gewone zeehond,eng:common seal, ENV=marine}
-            Pusa Scopoli, 1771 [genus]
-              Pusa hispida [species] {VERN=nld:kleine zeehond,nld:stinkrob,nld:ringelrob,eng:ringed seal, ENV=marine}
-          Ursidae [family]
-            Ursus [genus]
-              Ursus arctos [species] {VERN=nld:bruine beer,eng:brown bear, GROUP=Game mammals}
-              Ursus maritimus [species] {VERN=nld:ijsbeer,eng:polar bear, GROUP=Game mammals}
-        Cetacea [order] {VERN=nld:walvisachtigen,eng:whales, ENV=marine}
-          Balaenidae [family]
-            Balaena [genus]
-              Balaena mysticetus [species] {VERN=nld:groenlandse walvis,eng:bowhead whale, ENV=marine}
-            Eubalaena [genus]
-              Eubalaena glacialis [species] {VERN=nld:noordkaper,eng:north atlantic right whale, ENV=marine}
-          Balaenopteridae [family] {VERN=nld:vinvissen,eng:rorquals, ENV=marine}
-            Balaenoptera [genus] {VERN=eng:sei whale,nld:vinvissen,eng:fin whales, ENV=marine}
-              Balaenoptera borealis [species] {VERN=nld:noordse vinvis,eng:sei whale, ENV=marine}
-              Balaenoptera physalus [species] {VERN=nld:gewone vinvis,eng:fin whale, ENV=marine}
-            Megaptera [genus]
-              Megaptera novaeangliae [species] {VERN=nld:bultrug,eng:humpback whale, ENV=marine}
-          Delphinidae [family]
-            Delphinus [genus]
-              Delphinus delphis [species] {VERN=nld:gewone dolfijn,eng:common dolphin, ENV=marine}
-            Globicephala [genus]
-              Globicephala melas [species] {VERN=nld:griend,eng:long-finned pilot whale, ENV=marine}
-            Lagenorhynchus [genus]
-              Lagenorhynchus albirostris [species] {VERN=nld:witsnuitdolfijn,eng:white-beaked dolphin, ENV=marine}
-            Orcinus [genus]
-              Orcinus orca [species] {VERN=nld:zwaardwalvis,nld:orka,eng:common killer whale, ENV=marine}
-            Tursiops [genus]
-              Tursiops truncatus [species] {VERN=nld:tuimelaar,eng:common bottlenose dolphin, ENV=marine}
-          Phocoenidae [family]
-            Phocoena [genus]
-              Phocoena phocoena [species] {VERN=nld:bruinvis,eng:harbour porpoise, ENV=marine}
-          Physeteridae [family]
-            Physeter [genus]
-              Physeter macrocephalus [species] {VERN=nld:potvis,eng:sperm whale, ENV=marine}
-          Ziphiidae [family]
-            Hyperoodon Lacépède, 1804 [genus]
-              Hyperoodon ampullatus [species] {VERN=nld:butskop,eng:bottle-nosed whale, ENV=marine}
-        Chiroptera [order] {VERN=nld:vleermuizen,eng:bats}
-          Vespertilionidae [family]
-            Myotis [genus]
-              Myotis myotis [species] {VERN=nld:vale vleermuis,eng:greater mouse-eared bat}
-        Eulipotyphla Waddell, Okada & Hasegawa, 1999 [order]
-          =Insectivora [order]
-          Erinaceidae [family]
-            Erinaceus [genus]
-              Erinaceus europaeus [species] {VERN=nld:egel,eng:hedgehog}
-          Soricidae [family] {VERN=nld:spitsmuizen,eng:shrews}
-            Crocidura [genus]
-              Crocidura leucodon [species] {VERN=nld:veldspitsmuis,eng:bicolor whitetoothed shrew}
-              Crocidura russula [species] {VERN=nld:huisspitsmuis,eng:common european whitetoothed shrew}
-            Neomys [genus]
-              Neomys fodiens [species] {VERN=nld:waterspitsmuis,eng:european water shrew}
-            Sorex [genus]
-              Sorex araneus [species] {VERN=nld:bosspitsmuis,nld:gewone bosspitsmuis,eng:common shrew}
-              Sorex coronatus [species] {VERN=nld:tweekleurige bosspitsmuis,eng:french shrew}
-              Sorex minutus [species] {VERN=nld:dwergspitsmuis,eng:lesser shrew}
-          Talpidae [family]
-            Talpa [genus]
-              Talpa europaea [species] {VERN=nld:mol,eng:mole}
-        Lagomorpha [order] {VERN=nld:haasachtigen,eng:lagomorphs, GROUP=Game mammals}
-          Leporidae [family] {VERN=nld:hazen en konijnen,eng:hares and rabbits, GROUP=Game mammals}
-            Lepus [genus] {VERN=nld:echte hazen,eng:true hares, GROUP=Game mammals}
-              Lepus capensis [species] {VERN=nld:Kaapse haas,eng:Cape hare, GROUP=Game mammals}
-              Lepus europaeus [species] {VERN=eng:common hare,nld:haas,eng:brown hare, GROUP=Game mammals}
-              Lepus timidus [species] {VERN=eng:irish hare,nld:sneeuwhaas,eng:mountain hare, GROUP=Game mammals}
-            Oryctolagus [genus]
-              Oryctolagus cuniculus [species] {VERN=nld:konijn,eng:rabbit, GROUP=Game mammals}
-        Perissodactyla [order]
-          Equidae [family]
-            Equus [genus] {VERN=nld:paarden,eng:horses, GROUP=Game mammals}
-              Equus asinus [species] {VERN=nld:ezel,eng:ass, GROUP=Domestic mammals}
-              Equus caballus [species] {VERN=nld:paard,eng:horse, GROUP=Domestic mammals}
-              Equus ferus [species] {GROUP=Game mammals}
-                Equus ferus caballus [subspecies] {GROUP=Game mammals}
-        Primates [order]
-          Cebidae [family]
-            Cebus [genus] {VERN=nld:kapucijnaap,eng:capuchin monkey, GROUP=Game mammals}
-          Cercopithecidae [family]
-            Cercopithecus [genus]
-              Cercopithecus aethiops [species] {VERN=nld:groene meerkat,eng:grass monkey, GROUP=Game mammals}
-          Hominidae [family]
-            Homo [genus]
-              Homo sapiens [species] {VERN=nld:mens,eng:human}
-        Proboscidea [order] {VERN=nld:slurfdieren,eng:proboscideans}
-          Elephantidae [family] {VERN=nld:olifanten,eng:elephants}
-            Loxodonta [genus]
-              Loxodonta africana [species] {VERN=nld:Afrikaanse olifant,eng:African bush elephant, GROUP=Game mammals}
-            Mammuthus [genus] {VERN=nld:mammoet,eng:mammoth}
-              Mammuthus primigenius [species] {VERN=nld:wolharige mammoet,eng:wooly mammoth}
-        Rodentia [order] {VERN=nld:knaagdieren,eng:rodents}
-          Large rodent [unranked] {NT=other,VERN=nld:groot knaagdier}
-          Small_rodent [unranked] {NT=other,VERN=nld:klein knaagdier}
-          Arvicolidae [family]
-            Arvicola [genus] {VERN=nld:woelrat,nld:waterrat,eng:water vole}
-              Arvicola sapidus [species] {VERN=nld:zuidelijke waterrat,eng:southwestern water vole}
-              Arvicola terrestris [species] {VERN=nld:woelrat,eng:european water vole}
-                =Arvicola amphibius [species]
-            Clethrionomys [genus]
-              Clethrionomys glareolus [species] {VERN=nld:rosse woelmuis,eng:bank vole}
-                =Myodes glareolus [species]
-            Microtus [genus] {VERN=nld:woelmuis,eng:vole}
-              Microtus agrestis [species] {VERN=nld:aardmuis,eng:field vole}
-              Microtus arvalis [species] {VERN=nld:veldmuis,eng:common vole}
-              Microtus oeconomus [species] {VERN=nld:noordse woelmuis,eng:root vole}
-            Pitymys [genus]
-              Pitymys subterraneus [species] {VERN=nld:ondergrondse woelmuis,eng:earth vole}
-                =Microtus subterraneus [species]
-          Castoridae [family]
-            Castor [genus]
-              Castor fiber [species] {VERN=nld:bever,eng:beaver, GROUP=Game mammals}
-          Caviidae [family]
-            Cavia [genus]
-              Cavia porcellus [species] {VERN=nld:cavia,eng:guinae pig}
-          Cricetidae [family]
-            Cricetus [genus]
-              Cricetus cricetus [species] {VERN=nld:hamster,nld:korenwolf,eng:common hamster, GROUP=Game mammals}
-          Gliridae [family] {VERN=nld:slaapmuizen,eng:dormice}
-            Eliomys [genus]
-              Eliomys quercinus [species] {VERN=nld:eikelmuis,eng:garden dormouse}
-            Muscardinus [genus]
-              Muscardinus avellanarius [species] {VERN=nld:hazelmuis,eng:common dormouse}
-          Muridae [family] {VERN=nld:muizen en ratten,eng:old world rats and mice}
-            Apodemus [genus] {VERN=nld:bosmuizen,eng:field mouse}
-              Apodemus flavicollis [species] {VERN=nld:grote bosmuis,eng:yellownecked field mouse}
-              Apodemus sylvaticus [species] {VERN=nld:bosmuis,eng:longtailed field mouse}
-            Micromys Dehne, 1841 [genus]
-              Micromys minutus [species] {VERN=nld:dwergmuis,eng:harvest mouse}
-            Microtidae [subfamily]
-            Mus Linnaeus, 1758 [genus]
-              Mus musculus [species] {VERN=nld:huismuis,eng:huismuis}
-                =Mus domesticus [species]
-            Rattus [genus] {VERN=nld:rat,eng:rat}
-              Rattus norvegicus [species] {VERN=nld:rioolrat,nld:waterrat,nld:bruine rat,eng:brown rat}
-              Rattus rattus [species] {VERN=nld:dakrat,nld:huisrat,nld:scheepsrat,nld:zwarte rat,eng:house rat}
-          Sciuridae [family]
-            Sciurus Linnaeus, 1758 [genus]
-              Sciurus vulgaris [species] {VERN=nld:eekhoorn,eng:squirrel, GROUP=Game mammals}
-      Osteichthyes [class]
-        Anguilliformes [order]
-          Anguillidae [family]
-            Anguilla [genus]
-              Anguilla anguilla [species] {VERN=nld:paling,eng:eel, ENV=freshwater}
-          Congridae [family]
-            Conger [genus]
-              Conger conger [species] {VERN=nld:zeepaling,nld:kongeraal,eng:conger eel, ENV=marine}
-        Atheriniformes [order]
-          Atherinidae [family]
-            Atherina [genus]
-              Atherina boyeri [species] {VERN=eng:boyers sand smelt,nld:kleine koornaarvis,eng:big scale sand smelt, ENV=marine}
-              Atherina presbyter [species] {VERN=nld:koornaarvis,eng:sand smelt, ENV=marine}
-        Batrachoidiformes [order]
-          Lophiidae [family]
-            Lophius [genus]
-              Lophius piscatorius [species] {VERN=nld:zeeduivel,eng:angler fish, ENV=marine}
-        Cyprinodontiformes [order]
-          Belonidae [family]
-            Belone [genus]
-              Belone belone [species] {VERN=nld:geep,eng:garfish, ENV=marine}
-        Gadiformes [order]
-          Gadidae [family] {VERN=nld:kabeljauwen,eng:cods, ENV=marine}
-            Brosme [genus]
-              Brosme brosme [species] {VERN=nld:lom,eng:torsk, ENV=marine}
-            Ciliata [genus]
-              Ciliata mustela [species] {VERN=nld:vijfdradige meun,eng:five bearded rockling, ENV=marine}
-            Gadus [genus]
-              Gadus morhua [species] {VERN=nld:kabeljauw,eng:cod, ENV=marine}
-            Lota [genus]
-              Lota lota [species] {VERN=nld:kwabaal,eng:burbot, ENV=freshwater}
-            Melanogrammus [genus]
-              Melanogrammus aeglefinus [species] {VERN=nld:schelvis,eng:haddock, ENV=marine}
-            Merlangius [genus]
-              Merlangius merlangus [species] {VERN=nld:wijting,eng:whiting, ENV=marine}
-            Molva [genus]
-              Molva dypterygia [species] {VERN=nld:blauwe leng,eng:blue ling, ENV=marine}
-              Molva molva [species] {VERN=nld:leng,eng:ling, ENV=marine}
-            Pollachius [genus]
-              Pollachius pollachius [species] {VERN=nld:pollak,eng:green pollack, ENV=marine}
-              Pollachius virens [species] {VERN=eng:pollack,nld:koolvis,eng:coalfish, ENV=marine}
-            Trisopterus [genus]
-              Trisopterus luscus [species] {VERN=nld:steenbolk,eng:pouting, ENV=marine}
-              Trisopterus minutus [species] {VERN=nld:dwergbolk,eng:poor cod, ENV=marine}
-          Merlucciidae [family]
-            Merluccius [genus]
-              Merluccius merluccius [species] {VERN=nld:heek,eng:hake, ENV=marine}
-        Gasterosteiformes [order]
-          Gasterosteidae [family] {VERN=nld:stekelbaarzen,eng:stickleback, ENV=freshwater}
-            Gasterosteus [genus]
-              Gasterosteus aculeatus [species] {VERN=nld:driedoornige stekelbaars,eng:three spined stickleback, ENV=freshwater}
-            Pungitius [genus]
-              Pungitius pungitius [species] {VERN=nld:tiendoornige stekelbaars,eng:ten spined stickleback, ENV=freshwater}
-            Spinachia [genus]
-              Spinachia spinachia [species] {VERN=nld:zeestekelbaars,eng:sea stickleback, ENV=marine}
-        Pectiformes [order]
-          Mullidae [family]
-            Mullus [genus]
-              Mullus surmuletus [species] {VERN=nld:zeebarbeel,nld:mul,eng:red mullet, ENV=marine}
-        Perciformes [order]
-          Ammodytidae [family]
-            Ammodytes [genus]
-              Ammodytes marinus [species] {VERN=nld:noorse zandspiering,eng:raitts sandeel, ENV=marine}
-              Ammodytes tobianus [species] {VERN=nld:zandspiering,eng:lesser sandeel, ENV=marine}
-            Hyperoplus [genus]
-              Hyperoplus lanceolatus [species] {VERN=nld:smelt,eng:greater sandeel, ENV=marine}
-          Anarhichadidae [family]
-            Anarhichas [genus]
-              Anarhichas lupus [species] {VERN=nld:zeewolf,eng:wolf fish, ENV=marine}
-          Blenniidae [family]
-            Lipophrys [genus]
-              Lipophrys pholis [species] {VERN=nld:slijmvis,eng:shanny, ENV=marine}
-          Callionymidae [family]
-            Callionymus [genus]
-              Callionymus lyra [species] {VERN=nld:pitvis,eng:common dragonet, ENV=marine}
-          Carangidae [family]
-            Trachurus [genus]
-              Trachurus trachurus [species] {VERN=eng:scad,nld:horsmakreel,eng:horse mackerel, ENV=marine}
-          Gobiidae [family]
-            Pomatoschistus [genus]
-              Pomatoschistus lozanoi [species] {VERN=nld:Lozano's grondel,eng:Lozano's goby, ENV=marine}
-              Pomatoschistus microps [species] {VERN=nld:brakwatergrondel,eng:common goby, ENV=freshwater}
-              Pomatoschistus minutus [species] {VERN=nld:dikkopje,eng:sand goby, ENV=marine}
-          Mugilidae [family] {VERN=nld:harders,eng:grey mullets, ENV=marine}
-            Chelon [genus]
-              Chelon labrosus [species] {VERN=nld:diklipharder,eng:thick lipped grey mullet, ENV=marine}
-            Liza [genus]
-              Liza aurata [species] {VERN=nld:goudharder,eng:golden grey mullet, ENV=marine}
-              Liza ramada [species] {VERN=nld:dunlipharder,eng:thin lipped grey mullet, ENV=marine}
-          Moronidae [family]
-            Dicentrarchus [genus]
-              Dicentrarchus labrax [species] {VERN=nld:zeebaars,eng:bass, ENV=marine}
-          Percidae [family] {VERN=nld:echte baarzen,nld:zoetwaterbaarzen,eng:perciform fish, ENV=freshwater}
-            Gymnocephalus Bloch, 1793 [genus]
-              Gymnocephalus cernua [species] {VERN=nld:pos,eng:ruffe, ENV=freshwater}
-            Perca [genus]
-              Perca fluviatilis [species] {VERN=nld:baars,eng:perch, ENV=freshwater}
-            Stizostedion [genus]
-              Stizostedion lucioperca [species] {VERN=nld:snoekbaars,eng:pikeperch, ENV=freshwater}
-                =Sander lucioperca [species]
-          Sciaenidae [family]
-            Argyrosomus De la Pylaie, 1835 [genus]
-              Argyrosomus regius [species] {VERN=nld:ombervis,eng:meagre, ENV=marine}
-          Scombridae [family]
-            Scomber [genus]
-              Scomber japonicus [species] {VERN=nld:spaanse makreel,eng:chub mackerel, ENV=marine}
-              Scomber scombrus [species] {VERN=nld:makreel,eng:mackerel, ENV=marine}
-            Thunnus [genus]
-              Thunnus thynnus [species] {VERN=nld:tonijn,eng:northern blue fin tuna, ENV=marine}
-          Sparidae [family]
-            Pagellus [genus]
-              Pagellus bogaraveo [species] {VERN=nld:zeebrasem,eng:red sea bream, ENV=marine}
-            Spondyliosoma [genus]
-              Spondyliosoma cantharus [species] {VERN=nld:zeekarper,eng:black sea bream, ENV=marine}
-          Sphyraenidae [family]
-            Sphyraena [genus] {VERN=nld:barracuda,eng:barracuda, ENV=marine}
-          Trachinidae [family]
-            Echiichthys [genus]
-              Echiichthys vipera [species] {VERN=nld:kleine pieterman,eng:lesser weever, ENV=marine}
-            Trachinus Linnaeus, 1758 [genus]
-              Trachinus draco [species] {VERN=nld:grote pieterman,eng:greater weever, ENV=marine}
-          Zoarcidae [family]
-            Zoarces [genus]
-              Zoarces viviparus [species] {VERN=nld:puitaal,eng:eelpout, ENV=marine}
-        Siluriformes [order]
-          Siluridae [family]
-            Silurus [genus]
-              Silurus glanis [species] {VERN=nld:meerval,eng:catfish, ENV=freshwater}
-        Syngnathiformes [order]
-          Syngnathidae [family]
-            Syngnathus [genus]
-              Syngnathus acus [species] {VERN=nld:grote zeenaald,eng:great pipe fish, ENV=marine}
-      Reptilia [class] {VERN=nld:reptielen,eng:reptiles}
-        Squamata [order]
-          Anguidae [family]
-            Anguis [genus]
-              Anguis fragilis [species] {VERN=nld:hazelworm,eng:slow worm}
-          Colubridae [family]
-            Coronella [genus]
-              Coronella austriaca [species] {VERN=nld:gladde slang,eng:smooth snake}
-            Natrix [genus]
-              Natrix natrix [species] {VERN=nld:ringslang,eng:grass snake}
-          Lacertidae [family]
-            Lacerta [genus]
-              Lacerta agilis [species] {VERN=nld:duinhagedis,nld:heihagedis,nld:zandhagedis,eng:sand lizard}
-              Lacerta vivipara [species] {VERN=nld:kleine hagedis,nld:levendbarende hagedis,eng:viviparous lizard}
-                =Zootoca vivipara [species]
-            Podarcis [genus]
-              Podarcis muralis (Laurenti, 1768) [species]
-                =Lacerta muralis (Laurenti, 1768) [species] {VERN=nld:muurhagedis,eng:common wall lizard}
-          Viperidae [family]
-            Vipera Laurenti, 1768 [genus]
-              Vipera berus [species] {VERN=nld:adder,eng:adder}
-        Testudines [order]
-          Emydidae [family]
-            Emys [genus]
-              Emys orbicularis [species] {VERN=nld:europese moerasschildpad,eng:european pond turtle}
+        Amphibia [class] {VERN=nld:amfibieën,eng:amphibians}
+          Anura [order] {VERN=nld:kikkers en padden,eng:frogs and toads}
+            Bufonidae [family] {VERN=nld:echte padden,eng:true toads}
+              Bufo [genus] {VERN=nld:pad,eng:toad}
+                Bufo bufo [species] {VERN=nld:gewone pad,eng:common toad}
+                Bufo calamita [species] {VERN=nld:duinpad,nld:rugstreeppad,eng:natterjack toad}
+                Bufo viridis [species] {VERN=nld:groene pad,eng:european green toad}
+            Discoglossidae [family]
+              Bombina [genus]
+                Bombina bombina [species] {VERN=nld:roodbuikvuurpad,eng:fire bellied toad}
+                Bombina variegata [species] {VERN=nld:geelbuikvuurpad,eng:yellow bellied toad}
+            Hylidae [family]
+              Hyla [genus]
+                Hyla arborea [species] {VERN=nld:boomkikvors,nld:boomkikker,eng:tree frog}
+            Pelobatidae [family]
+              Pelobates [genus]
+                Pelobates fuscus [species] {VERN=nld:knoflookpad,eng:common spadefoot}
+            Ranidae [family] {VERN=nld:kikvorsen,nld:echte kikkers,eng:frogs}
+              Pelophylax [genus]
+              Rana [genus] {VERN=nld:kikker,eng:frog}
+                Rana arvalis [species] {VERN=nld:heikikvors,nld:heikikker,eng:moor frog}
+                Rana dalmatina [species] {VERN=nld:springkikvors,nld:springkikker,eng:agile frog}
+                Rana esculenta [species] {VERN=nld:groene kikvors,nld:bastaardkikker,eng:green frog}
+                Rana ridibunda [species] {VERN=nld:meerkikvors,nld:meerkikker,eng:lake frog}
+                Rana temporaria [species] {VERN=nld:bruine kikvors,eng:grass frog,nld:bruine kikker,eng:common frog}
+          Caudata [order]
+            Salamandridae [family] {VERN=nld:salamanders,eng:salamanders}
+              Salamandra [genus]
+                Salamandra salamandra [species] {VERN=nld:gevlekte landsalamander,nld:vuursalamander,eng:spotted salamander}
+              Triturus [genus]
+                Triturus alpestris [species] {VERN=nld:alpenwatersalamander,eng:alpine newt}
+                  =Mesotriton alpestris [species]
+                Triturus cristatus [species] {VERN=nld:grote watersalamander,nld:kamsalamander,eng:warty newt}
+                Triturus helveticus [species] {VERN=nld:draadsalamander,nld:zwemvoetsalamander,nld:vinpootsalamander,eng:palmate newt}
+                  =Lissotriton helveticus [species]
+                Triturus vulgaris [species] {VERN=nld:gewone salamander,nld:kleine watersalamander,eng:smooth newt}
+                  =Lissotriton vulgaris [species]
+        Aves [class] {VERN=nld:vogels,eng:birds}
+          Large bird [unranked] {NT=other, VERN=nld:grote vogels}
+          Medium bird [unranked] {NT=other, VERN=nld:middelgrote vogels}
+          Small bird [unranked] {NT=other, VERN=nld:kleine vogels}
+          Accipitriformes [order] {GROUP=Wild birds}
+            Accipitridae [family] {VERN=nld:sperwers,eng:hawks and eagles, GROUP=Wild birds}
+              Aquila [genus]
+                Aquila chrysaetos [species] {VERN=nld:steenarend,eng:golden eagle, GROUP=Wild birds}
+              Circus [genus] {VERN=nld:kiekendief,eng:harrier, GROUP=Wild birds}
+                Circus cyaneus [species] {VERN=nld:blauwe kiekendief,eng:hen harrier, GROUP=Wild birds}
+                Circus aeruginosus [species] {VERN=nld:bruine kiekendief,eng:marsh harrier, GROUP=Wild birds}
+              Accipiter [genus]
+                Accipiter gentilis [species] {VERN=nld:havik,eng:goshawk, GROUP=Wild birds}
+                Accipiter nisus [species] {VERN=nld:sperwer,eng:sparrow hawk, GROUP=Wild birds}
+              Aegypius [genus]
+                Aegypius monachus [species] {VERN=nld:monniksgier,eng:black vulture, GROUP=Wild birds}
+              Buteo [genus] {VERN=nld:buizerds,eng:buzzards, GROUP=Wild birds}
+                Buteo buteo [species] {VERN=nld:buizerd,eng:buzzard, GROUP=Wild birds}
+                Buteo lagopus [species] {VERN=nld:ruigpootbuizerd,eng:rough-legged buzzard, GROUP=Wild birds}
+              Gyps [genus]
+                Gyps fulvus [species] {VERN=nld:vale gier,eng:griffon vulture, GROUP=Wild birds}
+              Haliaeetus [genus]
+                Haliaeetus albicilla [species] {VERN=nld:zeearend,eng:white tailed eagle, GROUP=Wild birds}
+              Milvus [genus] {VERN=nld:wouw,eng:kite, GROUP=Wild birds}
+          Anseriformes [order]
+            Anatidae [family] {VERN=nld:eendachtigen,eng:ducks and geese, GROUP=Wild birds}
+              Anas [genus] {VERN=nld:echte zwemeenden, GROUP=Wild birds}
+                Anas acuta [species] {VERN=nld:pijlstaart,eng:pintail, GROUP=Wild birds}
+                Anas clypeata [species] {VERN=nld:slobeend,eng:shoveler, GROUP=Wild birds}
+                Anas crecca [species] {VERN=nld:wintertaling,eng:teal, GROUP=Wild birds}
+                Anas penelope [species] {VERN=nld:smient,eng:wigeon, GROUP=Wild birds}
+                  =Mareca penelope [species]
+                Anas platyrhynchos [species] {VERN=nld:wilde eend,eng:mallard, GROUP=Wild birds}
+                  Anas platyrhynchos domesticus [subspecies] {VERN=nld:eend,nld:soepeend,nld:tamme eend,eng:domestic mallard, GROUP=Domestic fowl}
+                Anas querquedula [species] {VERN=nld:zomertaling,eng:garganey, GROUP=Wild birds}
+                Anas strepera [species] {VERN=nld:krakeend,eng:gadwall, GROUP=Wild birds}
+              Anatinae [subfamily] {VERN=nld:gondeleenden,nld:duikeenden,eng:dabbling ducks, GROUP=Wild birds}
+              Anserinae [subfamily] {VERN=nld:gansachtigen,eng:geese, GROUP=Wild birds}
+              Anser [genus] {VERN=nld:gans,eng:goose, GROUP=Wild birds}
+                Anser albifrons [species] {VERN=nld:kolgans,eng:white fronted goose, GROUP=Wild birds}
+                Anser anser [species] {VERN=nld:grauwe gans,eng:greylag goose, GROUP=Wild birds}
+                  Anser anser domesticus [subspecies] {VERN=nld:gans,nld:soepgans,nld:huisgans,eng:domestic goose, GROUP=Domestic fowl}
+                Anser brachyrhynchus [species] {VERN=nld:kleine rietgans,eng:pink footed goose, GROUP=Wild birds}
+                Anser fabalis [species] {VERN=nld:rietgans,nld:taigarietgans,eng:bean goose, GROUP=Wild birds}
+              Aythya [genus] {VERN=nld:duikeend,eng:aythya sp, GROUP=Wild birds}
+                Aythya ferina [species] {VERN=nld:tafeleend,eng:pochard, GROUP=Wild birds}
+                Aythya fuligula [species] {VERN=nld:kuifeend,eng:tufted duck, GROUP=Wild birds}
+                Aythya marila [species] {VERN=nld:toppereend,nld:topper,eng:scaup, GROUP=Wild birds}
+              Branta [genus] {VERN=nld:brandgans,nld:rotgans,eng:black geese, GROUP=Wild birds}
+                Branta bernicla [species] {VERN=nld:rotgans,eng:brent goose, GROUP=Wild birds}
+                Branta leucopsis [species] {VERN=nld:brandgans,eng:barnacle goose, GROUP=Wild birds}
+              Bucephala [genus]
+                Bucephala clangula [species] {VERN=nld:brilduiker,eng:goldeneye, GROUP=Wild birds}
+              Clangula [genus]
+                Clangula hyemalis [species] {VERN=nld:ijseend,eng:long tailed duck, GROUP=Wild birds}
+              Cygnus [genus] {VERN=nld:zwaan,eng:swan, GROUP=Wild birds}
+                Cygnus bewickii [species] {VERN=nld:kleine zwaan,eng:bewicks swan, GROUP=Wild birds}
+                Cygnus cygnus [species] {VERN=nld:wilde zwaan,eng:whooper swan, GROUP=Wild birds}
+                Cygnus olor [species] {VERN=nld:knobbelzwaan,eng:mute swan, GROUP=Wild birds}
+                  Cygnus olor domesticus [subspecies] {VERN=nld:tamme zwaan,eng:domestic mute swan}
+              Melanitta [genus] {VERN=nld:zeeëend,eng:scoter, GROUP=Wild birds}
+                Melanitta fusca [species] {VERN=nld:grote zee-eend,eng:velvet scoter, GROUP=Wild birds}
+                Melanitta nigra [species] {VERN=nld:zwarte zee-eend,eng:common scoter, GROUP=Wild birds}
+              Mergus [genus] {VERN=nld:zaagbekken, GROUP=Wild birds}
+                Mergus albellus [species] {VERN=nld:nonnetje,eng:smew, GROUP=Wild birds}
+                  =Mergellus albellus [species]
+                Mergus merganser [species] {VERN=nld:grote zaagbek,eng:goosander, GROUP=Wild birds}
+                Mergus serrator [species] {VERN=nld:middelste zaagbek,eng:red breasted merganser, GROUP=Wild birds}
+              Netta [genus]
+                Netta rufina [species] {VERN=nld:krooneend,eng:red crested pochard, GROUP=Wild birds}
+              Somateria [genus]
+                Somateria mollissima [species] {VERN=nld:eidereend,eng:eider, GROUP=Wild birds}
+              Tadorna [genus]
+                Tadorna tadorna [species] {VERN=nld:bergeend,eng:shelduck, GROUP=Wild birds}
+          Apodiformes [order]
+            Apodidae [family]
+              Apus [genus] {VERN=nld:gierzwaluwen,eng:swifts, GROUP=Wild birds}
+                Apus apus [species] {VERN=nld:gierzwaluw,eng:swift, GROUP=Wild birds}
+          Charadriiformes [order]
+            Alcidae [family]
+              Alca [genus]
+                Alca torda [species] {VERN=nld:alk,eng:razorbill, GROUP=Wild birds}
+              Pinguinus [genus]
+                Pinguinus impennis [species] {VERN=nld:reuzenalk,eng:great auk, GROUP=Wild birds}
+              Uria [genus]
+                Uria aalge [species] {VERN=nld:zeekoet,eng:guillemot, GROUP=Wild birds}
+            Charadriidae [family] {VERN=nld:plevieren,eng:plovers, GROUP=Wild birds}
+              Charadrius [genus] {VERN=nld:plevier,eng:plover, GROUP=Wild birds}
+                Charadrius dubius [species] {VERN=nld:kleine plevier,eng:little ringed plover, GROUP=Wild birds}
+                Charadrius hiaticula [species] {VERN=nld:bontbekplevier,eng:ringed plover, GROUP=Wild birds}
+              Pluvialis [genus] {VERN=nld:plevier,eng:plover, GROUP=Wild birds}
+                Pluvialis apricarius [species] {VERN=nld:goudplevier,eng:golden plover, GROUP=Wild birds}
+                  =Pluvialis apricaria [species]
+                Pluvialis squatarola [species] {VERN=nld:zilverplevier,eng:grey plover, GROUP=Wild birds}
+              Vanellus [genus]
+                Vanellus vanellus [species] {VERN=nld:kievit,eng:lapwing, GROUP=Wild birds}
+            Haematopodidae [family]
+              Haematopus [genus]
+                Haematopus ostralegus [species] {VERN=nld:scholekster,eng:oystercatcher, GROUP=Wild birds}
+            Laridae [family]
+              Chlidonias [genus]
+                Chlidonias niger [species] {VERN=nld:zwarte stern,eng:Black tern, GROUP=Wild birds}
+              Larus [genus] {VERN=nld:meeuw,eng:gull, GROUP=Wild birds}
+                Larus argentatus [species] {VERN=nld:zilvermeeuw,eng:herring gull, GROUP=Wild birds}
+                Larus canus [species] {VERN=nld:stormmeeuw,eng:common gull, GROUP=Wild birds}
+                Larus fuscus Linnaeus, 1758 [species] {VERN=nld:kleine mantelmeeuw,eng:lesser blackbacked gull, GROUP=Wild birds}
+                Larus hyperboreus [species] {VERN=nld:grote burgemeester,eng:glaucous gull, GROUP=Wild birds}
+                Larus marinus [species] {VERN=nld:grote mantelmeeuw,eng:great blackbacked gull, GROUP=Wild birds}
+                Larus ridibundus [species] {VERN=nld:kokmeeuw,eng:black-headed gull, GROUP=Wild birds}
+                  =Chroicocephalus ridibundus [species]
+              Rissa [genus]
+                Rissa tridactyla [species] {VERN=nld:drieteenmeeuw,eng:kittiwake, GROUP=Wild birds}
+              Sterna [genus] {VERN=nld:stern,eng:tern, GROUP=Wild birds}
+                Sterna paradisaea [species] {VERN=nld:noordse stern,eng:arctic tern, GROUP=Wild birds}
+                Sterna hirundo [species] {VERN=nld:visdief,eng:common tern, GROUP=Wild birds}
+              Thalasseus [genus]
+                Thalasseus sandvicensis [species] {VERN=nld:grote stern, GROUP=Wild birds}
+            Recurvirostridae [family] {VERN=nld:kluten,eng:recurvirostridae, GROUP=Wild birds}
+              Recurvirostra [genus]
+                Recurvirostra avosetta [species] {VERN=nld:kluut,eng:avocet, GROUP=Wild birds}
+            Scolopacidae [family] {VERN=nld:snipachtigen,nld:strandlopers,eng:scolopacidae, GROUP=Wild birds}
+              Calidris [genus] {VERN=eng:stint,nld:strandloper,eng:sandpiper, GROUP=Wild birds}
+                Calidris alpina [species] {VERN=nld:bonte strandloper,eng:dunlin, GROUP=Wild birds}
+                Calidris canutus [species] {VERN=nld:kanoetstrandloper,nld:kanoet,eng:knot, GROUP=Wild birds}
+                Calidris minuta [species] {VERN=nld:kleine strandloper,eng:little stint, GROUP=Wild birds}
+                Calidris temminckii [species] {VERN=nld:Temmincks strandloper,eng:Temminck's stint, GROUP=Wild birds}
+              Gallinago [genus]
+                Gallinago gallinago [species] {VERN=nld:watersnip,eng:snipe, GROUP=Wild birds}
+                Gallinago media [species] {VERN=nld:poelsnip,eng:great snipe, GROUP=Wild birds}
+              Limosa [genus] {VERN=nld:grutto,nld:rosse grutto,eng:godwit, GROUP=Wild birds}
+                Limosa lapponica [species] {VERN=nld:rosse grutto,eng:bar tailed godwit, GROUP=Wild birds}
+                Limosa limosa [species] {VERN=nld:grutto,eng:black tailed godwit, GROUP=Wild birds}
+              Lymnocryptes [genus]
+                Lymnocryptes minimus [species] {VERN=nld:bokje,eng:jack snipe, GROUP=Wild birds}
+              Numenius [genus] {VERN=nld:wulpen,eng:curlews, GROUP=Wild birds}
+                Numenius arquata [species] {VERN=nld:wulp,eng:curlew, GROUP=Wild birds}
+                Numenius phaeopus [species] {VERN=nld:regenwulp,eng:whimbrel, GROUP=Wild birds}
+              Philomachus [genus]
+                Philomachus pugnax [species] {VERN=nld:kemphaan,eng:ruff, GROUP=Wild birds}
+                  =Calidris pugnax [species]
+              Scolopax [genus]
+                Scolopax rusticola [species] {VERN=nld:houtsnip,eng:woodcock, GROUP=Wild birds}
+              Tringa [genus] {VERN=nld:ruiterachtige,eng:sandpiper, GROUP=Wild birds}
+                Tringa totanus [species] {VERN=nld:tureluur,eng:redshank, GROUP=Wild birds}
+            Stercorariidae [family]
+              Stercorarius [genus]
+                Stercorarius parasiticus [species] {VERN=nld:kleine jager,eng:arctic skua, GROUP=Wild birds}
+                Stercorarius pomarinus [species] {VERN=nld:middelste jager,eng:pomarine jaeger, GROUP=Wild birds}
+                  =Arvicolinae [unranked]
+                Stercorarius skua [species] {VERN=nld:grote jager,eng:great skua, GROUP=Wild birds}
+          Ciconiiformes [order]
+            Ciconiidae [family]
+              Ciconia [genus]
+                Ciconia ciconia [species] {VERN=nld:ooievaar,eng:white stork, GROUP=Wild birds}
+                Ciconia nigra [species] {VERN=nld:zwarte ooievaar,eng:black stork, GROUP=Wild birds}
+            Threskiornithidae [family]
+              Platalea [genus]
+                Platalea leucorodia [species] {VERN=nld:lepelaar,eng:spoonbill, GROUP=Wild birds}
+          Columbiformes [order]
+            Columbidae [family]
+              Columba [genus] {VERN=eng:dove,nld:duif,eng:pigeon, GROUP=Wild birds}
+                Columba livia [species] {VERN=nld:duif,nld:huisduif,nld:stadsduif,eng:domestic pigeon, GROUP=Domestic fowl}
+                Columba oenas [species] {VERN=nld:holenduif,eng:stock dove, GROUP=Wild birds}
+                Columba palumbus [species] {VERN=nld:houtduif,eng:woodpigeon, GROUP=Wild birds}
+              Streptopelia [genus]
+                Streptopelia turtur [species] {VERN=nld:tortelduif,nld:zomertortel,eng:turtle dove, GROUP=Wild birds}
+          Falconiformes [order] {GROUP=Wild birds}
+            Falconidae [family]
+              Falco [genus] {VERN=nld:valk,eng:falcon, GROUP=Wild birds}
+                Falco peregrinus [species] {VERN=nld:slechtvalk,eng:peregrine, GROUP=Wild birds}
+                Falco subbuteo [species] {VERN=nld:boomvalk,eng:hobby, GROUP=Wild birds}
+                Falco tinnunculus [species] {VERN=nld:torenvalk,eng:kestrel, GROUP=Wild birds}
+          Galliformes [order] {VERN=nld:hoenderachtigen,eng:fowllike birds, GROUP=Wild birds}
+            Phasianidae [family] {VERN=nld:hoenders}
+              Coturnix [genus]
+                Coturnix coturnix [species] {VERN=nld:kwartel,eng:quail, GROUP=Wild birds}
+              Fulica [genus]
+                Fulica atra [species] {VERN=nld:meerkoet,eng:coot, GROUP=Wild birds}
+              Gallinula [genus]
+                Gallinula chloropus [species] {VERN=nld:waterhoen,eng:moorhen, GROUP=Wild birds}
+              Gallus Brisson, 1760 [genus]
+                Gallus gallus [species]
+                  Gallus gallus domesticus [subspecies] {VERN=nld:kip,nld:huishoen,eng:domestic fowl, GROUP=Domestic fowl}
+              Lyrurus [genus]
+                Lyrurus tetrix [species] {VERN=nld:korhoen,eng:black grouse, GROUP=Wild birds}
+                  =Tetrao tetrix [species]
+              Meleagris [genus]
+                Meleagris gallopavo [species] {VERN=nld:kalkoen,eng:turkey, GROUP=Domestic fowl}
+              Pavo [genus]
+                Pavo cristata [species] {VERN=nld:pauw,eng:peafowl, GROUP=Domestic fowl}
+                  =Pavo cristatus [species]
+              Perdix [genus]
+                Perdix perdix [species] {VERN=nld:patrijs,eng:partridge, GROUP=Wild birds}
+              Phasianus [genus]
+                Phasianus colchicus [species] {VERN=nld:fazant,eng:phaesant, GROUP=Wild birds}
+              Porzana [genus]
+                Porzana parva [species] {VERN=nld:klein waterhoen,eng:little crake, GROUP=Wild birds}
+          Gaviiformes [order]
+            Gaviidae [family]
+              Gavia [genus] {VERN=nld:duiker,eng:diver, GROUP=Wild birds}
+                Gavia arctica [species] {VERN=nld:parelduiker,eng:black throated diver, GROUP=Wild birds}
+                Gavia stellata [species] {VERN=nld:roodkeelduiker,eng:red throated diver, GROUP=Wild birds}
+          Gruiformes [order]
+            Gruidae [family]
+              Grus [genus]
+                Grus grus [species] {VERN=nld:kraanvogel,eng:crane, GROUP=Wild birds}
+            Otididae [family]
+              Otis [genus]
+                Otis tarda [species] {VERN=nld:grote trap,eng:great bustard, GROUP=Wild birds}
+            Rallidae [family] {VERN=nld:rallen en bleshoenders,nld:rallen,eng:rails, GROUP=Wild birds}
+              Rallus [genus]
+                Rallus aquaticus [species] {VERN=nld:waterral,eng:water rail, GROUP=Wild birds}
+          Passeriformes [order] {VERN=nld:zangvogels,eng:passeriformes, GROUP=Wild birds}
+            Alaudidae [family]
+              Alauda [genus]
+                Alauda arvensis [species] {VERN=nld:veldleeuwerik,eng:sand martin, GROUP=Wild birds}
+            Corvidae [family] {VERN=nld:kraaien,eng:corvids, GROUP=Wild birds}
+              Corvus [genus] {VERN=nld:kraaiachtige,eng:crows and ravens, GROUP=Wild birds}
+                Corvus corax [species] {VERN=nld:raaf,eng:raven, GROUP=Wild birds}
+                Corvus cornix [species] {VERN=nld:bonte kraai,eng:hooded crow, GROUP=Wild birds}
+                Corvus corone [species] {VERN=nld:bonte kraai,nld:zwarte kraai,eng:carrion crow, GROUP=Wild birds}
+                Corvus frugilegus [species] {VERN=nld:roek,eng:rook, GROUP=Wild birds}
+                Corvus monedula [species] {VERN=nld:kauw,eng:jackdaw, GROUP=Wild birds}
+              Garrulus Brisson 1760 [genus]
+                Garrulus glandarius [species] {VERN=nld:vlaamse gaai,nld:gaai,eng:jay, GROUP=Wild birds}
+              Pica Brisson 1760 [genus]
+                Pica pica [species] {VERN=nld:ekster,eng:magpie, GROUP=Wild birds}
+            Emberizidae [family]
+              Emberiza [genus] {VERN=nld:gorzen,eng:buntings, GROUP=Wild birds}
+                Emberiza schoeniclus [species] {VERN=nld:rietgors,eng:common reed bunting, GROUP=Wild birds}
+            Fringillidae [family] {VERN=nld:vinken,eng:finches, GROUP=Wild birds}
+              Carduelis [genus]
+                Carduelis cannabina [species] {VERN=nld:kneu,eng:linnet, GROUP=Wild birds}
+                  =Linaria cannabina [species]
+                Carduelis carduelis [species] {VERN=nld:putter,eng:goldfinch, GROUP=Wild birds}
+              Fringilla [genus]
+                Fringilla coelebs [species] {VERN=nld:vink,eng:chaffinch, GROUP=Wild birds}
+              Pyrrhula [genus]
+                Pyrrhula pyrrhula [species] {VERN=nld:goudvink,eng:bullfinch, GROUP=Wild birds}
+            Hirundinidae [family]
+              Delichon [genus]
+                Delichon urbica [species] {VERN=nld:huiszwaluw,eng:house martin, GROUP=Wild birds}
+                  =Delichon urbicum [species]
+            Motacillidae [family]
+              Motacilla [genus]
+                Motacilla flava [species] {VERN=nld:gele kwikstaart,eng:blue-headed wagtail, GROUP=Wild birds}
+            Muscicapidae [family]
+              Sylvia [genus] {VERN=nld:grasmusachtige,eng:warblers, GROUP=Wild birds}
+                Sylvia communis [species] {VERN=nld:grasmus,eng:whitethroat, GROUP=Wild birds}
+            Paridae [family] {VERN=nld:mezen,eng:tits, GROUP=Wild birds}
+              Parus [genus]
+                Parus major [species] {VERN=nld:koolmees,eng:great tit, GROUP=Wild birds}
+            Passeridae [family]
+              Passer Brisson 1760 [genus] {VERN=nld:mus,eng:sparrow, GROUP=Wild birds}
+                Passer domesticus [species] {VERN=nld:huismus,eng:house sparrow, GROUP=Wild birds}
+                Passer montanus [species] {VERN=nld:ringmus,eng:tree sparrow, GROUP=Wild birds}
+            Sturnidae [family]
+              Sturnus [genus]
+                Sturnus vulgaris [species] {VERN=nld:spreeuw,eng:starling, GROUP=Wild birds}
+            Turdidae [family]
+              Erithacus [genus]
+                Erithacus rubecula [species] {VERN=nld:roodborst,eng:robin, GROUP=Wild birds}
+              Turdus [genus] {VERN=nld:lijsterachtige,eng:thrush, GROUP=Wild birds}
+                Turdus iliacus [species] {VERN=nld:koperwiek,eng:redwing, GROUP=Wild birds}
+                Turdus merula [species] {VERN=nld:merel,eng:blackbird, GROUP=Wild birds}
+                Turdus philomelos [species] {VERN=nld:zanglijster,eng:song thrush, GROUP=Wild birds}
+                Turdus pilaris [species] {VERN=nld:kramsvogel,eng:fieldfare, GROUP=Wild birds}
+                Turdus viscivorus [species] {VERN=nld:grote lijster,eng:mistle thrush, GROUP=Wild birds}
+          Pelecaniformes [order]
+            Ardeidae [family] {VERN=nld:reigers,eng:herons and bitterns, GROUP=Wild birds}
+              Ardea [genus] {VERN=nld:reiger,eng:heron, GROUP=Wild birds}
+                Ardea cinerea [species] {VERN=nld:blauwe reiger,eng:grey heron, GROUP=Wild birds}
+                Ardea purpurea [species] {VERN=nld:purperreiger,eng:purple heron, GROUP=Wild birds}
+              Botaurus [genus]
+                Botaurus stellaris [species] {VERN=nld:roerdomp,eng:bittern, GROUP=Wild birds}
+              Egretta [genus]
+                Egretta alba [species] {VERN=nld:grote zilverreiger,eng:great white heron, GROUP=Wild birds}
+                  =Casmerodius albus [species]
+                Egretta garzetta [species] {VERN=nld:kleine zilverreiger,eng:little egret, GROUP=Wild birds}
+              Nycticorax [genus]
+                Nycticorax nycticorax [species] {VERN=nld:kwak,eng:night heron, GROUP=Wild birds}
+            Pelecanidae [family]
+              Pelecanus [genus]
+                Pelecanus crispus [species] {VERN=nld:kroeskoppelikaan,eng:dalmatian pelican, GROUP=Wild birds}
+            Phalacrocoracidae [family]
+              Phalacrocorax [genus]
+                Phalacrocorax carbo [species] {VERN=nld:aalscholver,eng:cormorant, GROUP=Wild birds}
+                Phalacrocorax pygmeus [species] {VERN=nld:dwergaalscholver,eng:pygmy cormorant, GROUP=Wild birds}
+          Phoenicopteriformes [order]
+            Phoenicopteridae [family]
+              Phoenicopterus [genus]
+                Phoenicopterus ruber [species] {VERN=nld:flamingo,eng:greater flamingo, GROUP=Wild birds}
+                  =Phoenicopterus roseus [species]
+          Piciformes [order]
+            Picidae [family]
+              Dendrocopos [genus]
+                Dendrocopos major [species] {VERN=nld:grote bonte specht,eng:great spotted woodpecker, GROUP=Wild birds}
+          Podicipediformes [order]
+            Podicipedidae [family]
+              Podiceps [genus]
+                Podiceps cristatus [species] {VERN=nld:fuut,eng:great crested grebe, GROUP=Wild birds}
+                Podiceps nigricollis [species] {VERN=nld:geoorde fuut,eng:black-necked Grebe, GROUP=Wild birds}
+              Tachybaptus [genus]
+                Tachybaptus ruficollis [species] {VERN=nld:dodaars,eng:little grebe, GROUP=Wild birds}
+          Procellariiformes [order]
+            Procellariidae [family] {VERN=nld:stormvogels,eng:shearwater, GROUP=Wild birds}
+              Pterodroma [genus] {VERN=nld:echte haaksnavelstormvogels,eng:gadfly petrels, GROUP=Wild birds}
+              Fulmarus [genus]
+                Fulmarus glacialis [species] {VERN=nld:noordse stormvogel,eng:fulma, GROUP=Wild birds}
+            Sulidae [family]
+              Sula [genus]
+                Sula bassana [species] {VERN=nld:Jan-van-gent,eng:gannet, GROUP=Wild birds}
+                  =Morus bassanus [species]
+          Strigiformes [order] {GROUP=Wild birds}
+            Strigidae [family] {VERN=nld:uilen,eng:owls, GROUP=Wild birds}
+              Asio [genus]
+                Asio flammeus [species] {VERN=nld:velduil,eng:shorteared owl, GROUP=Wild birds}
+                Asio otus [species] {VERN=nld:ransuil,eng:longeared owl, GROUP=Wild birds}
+              Athene [genus]
+                Athene noctua [species] {VERN=nld:steenuil,eng:little owl, GROUP=Wild birds}
+              Bubo [genus]
+                Bubo bubo [species] {VERN=nld:oehoe,eng:eagle owl, GROUP=Wild birds}
+              Strix [genus]
+                Strix aluco [species] {VERN=nld:bosuil,eng:tawny owl, GROUP=Wild birds}
+              Tyto Billberg, 1828 [genus]
+                Tyto alba [species] {VERN=nld:kerkuil,eng:barn owl, GROUP=Wild birds}
+        Chondrichthyes [class] {VERN=nld:kraakbeenvissen,eng:cartilaginous fishes, ENV=marine}
+          Elasmobranchii [subclass] {VERN=nld:haaien en roggen, ENV=marine}
+          Lamniformes [order]
+            Alopiidae [family]
+              Alopias [genus]
+                Alopias vulpinus [species] {VERN=nld:voshaai,eng:common thresher, ENV=marine}
+          Rajiformes [order]
+            Dasyatidae [family]
+              Dasyatis Rafinesque, 1810 [genus]
+                Dasyatis pastinaca [species] {VERN=nld:pijlstaartrog,eng:sting ray, ENV=marine}
+            Rajidae [family] {VERN=nld:roggen,eng:skates and rays, ENV=marine}
+              Raja [genus]
+                Raja batis [species] {VERN=eng:common skate,nld:vleet,eng:flapper skate, ENV=marine}
+                Raja clavata [species] {VERN=nld:stekelrog,eng:thornback ray, ENV=marine}
+                Raja miraletus [species] {VERN=nld:bruine rog, ENV=marine}
+                Raja montagui [species] {VERN=nld:gevlekte rog,eng:spotted ray, ENV=marine}
+          Selachii [order]
+            Scyliorhinidae [family]
+              Scyliorhinus [genus]
+                Scyliorhinus canicula [species] {VERN=eng:lesser spotted dogfish,nld:hondshaai, ENV=marine}
+            Squalidae [family]
+              Squalus Linnaeus, 1758 [genus]
+                Squalus acanthias [species] {VERN=eng:spurdog,nld:doornhaai,eng:spiny dogfish, ENV=marine}
+            Squatinidae [family]
+              Squatina [genus]
+                Squatina squatina [species] {VERN=eng:monkfish,nld:zee-engel,eng:angel fish, ENV=marine}
+            Triakidae [family] {VERN=nld:ruwe en gladde haaien,eng:triakidae, ENV=marine}
+              Galeorhinus [genus]
+                Galeorhinus galeus [species] {VERN=nld:ruwe haai,eng:tope, ENV=marine}
+              Mustelus [genus]
+                Mustelus asterias [species] {VERN=nld:gevlekte gladde haai,eng:starry smooth hound, ENV=marine}
+                Mustelus mustelus [species] {VERN=nld:gladde haai,eng:common smooth hound, ENV=marine}
+        Mammalia [class] {VERN=nld:zoogdier,eng:mammals}
+          Large mammal [unranked] {NT=other, VERN=nld:groot zoogdier}
+          Medium mammal [unranked] {NT=other, VERN=nld:middelgroot zoogdier}
+          Small mammal [unranked] {NT=other, VERN=nld:klein zoogdier}
+          Marine mammal [unranked] {NT=other, VERN=nld:zeezoogdier, ENV=marine}
+          Artiodactyla [order]
+            Bovidae [family] {VERN=nld:holhoornigen,eng:bovids, GROUP=Game mammals}
+              Bison [genus] {GROUP=Game mammals}
+                Bison priscus [species] {VERN=nld:wisent,eng:european wisent, GROUP=Game mammals}
+              Bos [genus] {GROUP=Game mammals}
+                Bos primigenius [species] {VERN=nld:oerrund,nld:oeros,eng:aurochs, GROUP=Game mammals}
+                Bos taurus [species] {VERN=nld:rund,eng:cattle, GROUP=Domestic mammals}
+              Capra [genus]
+                Capra hircus [species] {VERN=nld:geit,eng:goat, GROUP=Domestic mammals}
+              Ovis [genus]
+                Ovis ammon [species] {VERN=eng:wild sheep,nld:moeflon,eng:mouflon, GROUP=Game mammals}
+                Ovis aries [species] {VERN=nld:Moeflon,nld:schaap,eng:sheep, GROUP=Domestic mammals}
+            Camelidae [family]
+              Camelus [genus]
+                Camelus bactrianus [species] {VERN=nld:kameel,eng:bactrian camel, GROUP=Domestic mammals}
+                Camelus dromedarius [species] {VERN=nld:dromedaris,eng:dromedary, GROUP=Domestic mammals}
+            Cervidae [family] {VERN=nld:herten,eng:deer, GROUP=Game mammals}
+              Alces [genus]
+                Alces alces [species] {VERN=nld:eland,eng:elk, GROUP=Game mammals}
+              Capreolus [genus]
+                Capreolus capreolus [species] {VERN=nld:ree,eng:roe deer, GROUP=Game mammals}
+              Cervus [genus]
+                Cervus elaphus [species] {VERN=nld:edelhert,eng:red deer, GROUP=Game mammals}
+              Dama [genus]
+                Dama dama [species] {VERN=nld:damhert,eng:fallow deer, GROUP=Game mammals}
+              Megaloceros [genus]
+                Megaloceros giganteus [species] {GROUP=Game mammals}
+              Rangifer [genus]
+                Rangifer tarandus [species] {VERN=nld:rendier,eng:reindeer, GROUP=Game mammals}
+            Hippopotamidae [family]
+              Hippopotamus [genus] {VERN=nld:nijlpaard,eng:hippopotamus}
+            Suidae [family]
+              Sus [genus]
+                Sus domesticus [species] {VERN=nld:varken,eng:pig, GROUP=Domestic mammals}
+                Sus scrofa [species] {VERN=nld:everzwijn,nld:wild zwijn,eng:wild boar, GROUP=Game mammals}
+          Carnivora [order] {VERN=nld:roofdieren,eng:carnivorans, GROUP=Game mammals}
+            Canidae [family] {GROUP=Game mammals}
+              Canis [genus] {GROUP=Game mammals}
+                Canis familiaris [species] {VERN=nld:hond,eng:dog, GROUP=Domestic mammals}
+                Canis lupus [species] {VERN=nld:wolf,eng:wolf, GROUP=Game mammals}
+              Vulpes [genus]
+                Vulpes vulpes [species] {VERN=nld:vos,eng:fox, GROUP=Game mammals}
+            Felidae [family] {VERN=nld:katten, GROUP=Game mammals}
+              Felis [genus]
+                Felis catus [species] {VERN=nld:kat,nld:huiskat,eng:cat, GROUP=Domestic mammals}
+                Felis silvestris [species] {VERN=nld:wilde kat,eng:cat, GROUP=Game mammals}
+              Lynx [genus]
+                Lynx lynx [species] {VERN=nld:lynx,eng:european lynx, GROUP=Game mammals}
+              Panthera [genus]
+                Panthera leo [species] {VERN=nld:leeuw,eng:lion, GROUP=Game mammals}
+            Mustelidae [family] {VERN=nld:marterachtigen,eng:mustelidae, GROUP=Game mammals}
+              Lutra [genus]
+                Lutra lutra (Linnaeus, 1758) [species] {VERN=nld:otter,eng:otter, GROUP=Game mammals}
+              Martes [genus] {VERN=nld:marter,eng:martens, GROUP=Game mammals}
+                Martes foina [species] {VERN=nld:steenmarter,eng:beach marten, GROUP=Game mammals}
+                Martes martes [species] {VERN=nld:boommarter,eng:pine marten, GROUP=Game mammals}
+              Meles [genus]
+                Meles meles [species] {VERN=nld:das,eng:badger, GROUP=Game mammals}
+              Mustela Linnaeus, 1758 [genus]
+                Mustela erminea [species] {VERN=eng:ermine,nld:hermelijn,eng:stoat, GROUP=Game mammals}
+                Mustela nivalis [species] {VERN=nld:wezel,eng:weasel, GROUP=Game mammals}
+                Mustela putorius [species] {VERN=nld:bunzing,eng:polecat, GROUP=Game mammals}
+                  =Putorius putorius [species]
+                  Mustela putorius furo [subspecies] {VERN=nld:fret,eng:ferret, GROUP=Domestic mammals}
+                    =Mustela furo [species]
+                Mustela lutreola [species] {VERN=nld:Europese nerts}
+            Phocidae [family] {VERN=nld:robben,nld:zeehondachtigen,eng:seals, ENV=marine}
+              Halichoerus [genus]
+                Halichoerus grypus [species] {VERN=nld:kegelrob,nld:grijze zeehond,eng:grey seal, ENV=marine}
+              Phoca [genus]
+                Phoca vitulina [species] {VERN=nld:gewone zeehond,eng:common seal, ENV=marine}
+              Pusa Scopoli, 1771 [genus]
+                Pusa hispida [species] {VERN=nld:kleine zeehond,nld:stinkrob,nld:ringelrob,eng:ringed seal, ENV=marine}
+            Ursidae [family]
+              Ursus [genus]
+                Ursus arctos [species] {VERN=nld:bruine beer,eng:brown bear, GROUP=Game mammals}
+                Ursus maritimus [species] {VERN=nld:ijsbeer,eng:polar bear, GROUP=Game mammals}
+          Cetacea [order] {VERN=nld:walvisachtigen,eng:whales, ENV=marine}
+            Balaenidae [family]
+              Balaena [genus]
+                Balaena mysticetus [species] {VERN=nld:groenlandse walvis,eng:bowhead whale, ENV=marine}
+              Eubalaena [genus]
+                Eubalaena glacialis [species] {VERN=nld:noordkaper,eng:north atlantic right whale, ENV=marine}
+            Balaenopteridae [family] {VERN=nld:vinvissen,eng:rorquals, ENV=marine}
+              Balaenoptera [genus] {VERN=eng:sei whale,nld:vinvissen,eng:fin whales, ENV=marine}
+                Balaenoptera borealis [species] {VERN=nld:noordse vinvis,eng:sei whale, ENV=marine}
+                Balaenoptera physalus [species] {VERN=nld:gewone vinvis,eng:fin whale, ENV=marine}
+              Megaptera [genus]
+                Megaptera novaeangliae [species] {VERN=nld:bultrug,eng:humpback whale, ENV=marine}
+            Delphinidae [family]
+              Delphinus [genus]
+                Delphinus delphis [species] {VERN=nld:gewone dolfijn,eng:common dolphin, ENV=marine}
+              Globicephala [genus]
+                Globicephala melas [species] {VERN=nld:griend,eng:long-finned pilot whale, ENV=marine}
+              Lagenorhynchus [genus]
+                Lagenorhynchus albirostris [species] {VERN=nld:witsnuitdolfijn,eng:white-beaked dolphin, ENV=marine}
+              Orcinus [genus]
+                Orcinus orca [species] {VERN=nld:zwaardwalvis,nld:orka,eng:common killer whale, ENV=marine}
+              Tursiops [genus]
+                Tursiops truncatus [species] {VERN=nld:tuimelaar,eng:common bottlenose dolphin, ENV=marine}
+            Phocoenidae [family]
+              Phocoena [genus]
+                Phocoena phocoena [species] {VERN=nld:bruinvis,eng:harbour porpoise, ENV=marine}
+            Physeteridae [family]
+              Physeter [genus]
+                Physeter macrocephalus [species] {VERN=nld:potvis,eng:sperm whale, ENV=marine}
+            Ziphiidae [family]
+              Hyperoodon Lacépède, 1804 [genus]
+                Hyperoodon ampullatus [species] {VERN=nld:butskop,eng:bottle-nosed whale, ENV=marine}
+          Chiroptera [order] {VERN=nld:vleermuizen,eng:bats}
+            Vespertilionidae [family]
+              Myotis [genus]
+                Myotis myotis [species] {VERN=nld:vale vleermuis,eng:greater mouse-eared bat}
+          Eulipotyphla Waddell, Okada & Hasegawa, 1999 [order]
+            =Insectivora [order]
+            Erinaceidae [family]
+              Erinaceus [genus]
+                Erinaceus europaeus [species] {VERN=nld:egel,eng:hedgehog}
+            Soricidae [family] {VERN=nld:spitsmuizen,eng:shrews}
+              Crocidura [genus]
+                Crocidura leucodon [species] {VERN=nld:veldspitsmuis,eng:bicolor whitetoothed shrew}
+                Crocidura russula [species] {VERN=nld:huisspitsmuis,eng:common european whitetoothed shrew}
+              Neomys [genus]
+                Neomys fodiens [species] {VERN=nld:waterspitsmuis,eng:european water shrew}
+              Sorex [genus]
+                Sorex araneus [species] {VERN=nld:bosspitsmuis,nld:gewone bosspitsmuis,eng:common shrew}
+                Sorex coronatus [species] {VERN=nld:tweekleurige bosspitsmuis,eng:french shrew}
+                Sorex minutus [species] {VERN=nld:dwergspitsmuis,eng:lesser shrew}
+            Talpidae [family]
+              Talpa [genus]
+                Talpa europaea [species] {VERN=nld:mol,eng:mole}
+          Lagomorpha [order] {VERN=nld:haasachtigen,eng:lagomorphs, GROUP=Game mammals}
+            Leporidae [family] {VERN=nld:hazen en konijnen,eng:hares and rabbits, GROUP=Game mammals}
+              Lepus [genus] {VERN=nld:echte hazen,eng:true hares, GROUP=Game mammals}
+                Lepus capensis [species] {VERN=nld:Kaapse haas,eng:Cape hare, GROUP=Game mammals}
+                Lepus europaeus [species] {VERN=eng:common hare,nld:haas,eng:brown hare, GROUP=Game mammals}
+                Lepus timidus [species] {VERN=eng:irish hare,nld:sneeuwhaas,eng:mountain hare, GROUP=Game mammals}
+              Oryctolagus [genus]
+                Oryctolagus cuniculus [species] {VERN=nld:konijn,eng:rabbit, GROUP=Game mammals}
+          Perissodactyla [order]
+            Equidae [family]
+              Equus [genus] {VERN=nld:paarden,eng:horses, GROUP=Game mammals}
+                Equus asinus [species] {VERN=nld:ezel,eng:ass, GROUP=Domestic mammals}
+                Equus caballus [species] {VERN=nld:paard,eng:horse, GROUP=Domestic mammals}
+                Equus ferus [species] {GROUP=Game mammals}
+                  Equus ferus caballus [subspecies] {GROUP=Game mammals}
+          Primates [order]
+            Cebidae [family]
+              Cebus [genus] {VERN=nld:kapucijnaap,eng:capuchin monkey, GROUP=Game mammals}
+            Cercopithecidae [family]
+              Cercopithecus [genus]
+                Cercopithecus aethiops [species] {VERN=nld:groene meerkat,eng:grass monkey, GROUP=Game mammals}
+            Hominidae [family]
+              Homo [genus]
+                Homo sapiens [species] {VERN=nld:mens,eng:human}
+          Proboscidea [order] {VERN=nld:slurfdieren,eng:proboscideans}
+            Elephantidae [family] {VERN=nld:olifanten,eng:elephants}
+              Loxodonta [genus]
+                Loxodonta africana [species] {VERN=nld:Afrikaanse olifant,eng:African bush elephant, GROUP=Game mammals}
+              Mammuthus [genus] {VERN=nld:mammoet,eng:mammoth}
+                Mammuthus primigenius [species] {VERN=nld:wolharige mammoet,eng:wooly mammoth}
+          Rodentia [order] {VERN=nld:knaagdieren,eng:rodents}
+            Large rodent [unranked] {NT=other,VERN=nld:groot knaagdier}
+            Small_rodent [unranked] {NT=other,VERN=nld:klein knaagdier}
+            Arvicolidae [family]
+              Arvicola [genus] {VERN=nld:woelrat,nld:waterrat,eng:water vole}
+                Arvicola sapidus [species] {VERN=nld:zuidelijke waterrat,eng:southwestern water vole}
+                Arvicola terrestris [species] {VERN=nld:woelrat,eng:european water vole}
+                  =Arvicola amphibius [species]
+              Clethrionomys [genus]
+                Clethrionomys glareolus [species] {VERN=nld:rosse woelmuis,eng:bank vole}
+                  =Myodes glareolus [species]
+              Microtus [genus] {VERN=nld:woelmuis,eng:vole}
+                Microtus agrestis [species] {VERN=nld:aardmuis,eng:field vole}
+                Microtus arvalis [species] {VERN=nld:veldmuis,eng:common vole}
+                Microtus oeconomus [species] {VERN=nld:noordse woelmuis,eng:root vole}
+              Pitymys [genus]
+                Pitymys subterraneus [species] {VERN=nld:ondergrondse woelmuis,eng:earth vole}
+                  =Microtus subterraneus [species]
+            Castoridae [family]
+              Castor [genus]
+                Castor fiber [species] {VERN=nld:bever,eng:beaver, GROUP=Game mammals}
+            Caviidae [family]
+              Cavia [genus]
+                Cavia porcellus [species] {VERN=nld:cavia,eng:guinae pig}
+            Cricetidae [family]
+              Cricetus [genus]
+                Cricetus cricetus [species] {VERN=nld:hamster,nld:korenwolf,eng:common hamster, GROUP=Game mammals}
+            Gliridae [family] {VERN=nld:slaapmuizen,eng:dormice}
+              Eliomys [genus]
+                Eliomys quercinus [species] {VERN=nld:eikelmuis,eng:garden dormouse}
+              Muscardinus [genus]
+                Muscardinus avellanarius [species] {VERN=nld:hazelmuis,eng:common dormouse}
+            Muridae [family] {VERN=nld:muizen en ratten,eng:old world rats and mice}
+              Apodemus [genus] {VERN=nld:bosmuizen,eng:field mouse}
+                Apodemus flavicollis [species] {VERN=nld:grote bosmuis,eng:yellownecked field mouse}
+                Apodemus sylvaticus [species] {VERN=nld:bosmuis,eng:longtailed field mouse}
+              Micromys Dehne, 1841 [genus]
+                Micromys minutus [species] {VERN=nld:dwergmuis,eng:harvest mouse}
+              Microtidae [subfamily]
+              Mus Linnaeus, 1758 [genus]
+                Mus musculus [species] {VERN=nld:huismuis,eng:huismuis}
+                  =Mus domesticus [species]
+              Rattus [genus] {VERN=nld:rat,eng:rat}
+                Rattus norvegicus [species] {VERN=nld:rioolrat,nld:waterrat,nld:bruine rat,eng:brown rat}
+                Rattus rattus [species] {VERN=nld:dakrat,nld:huisrat,nld:scheepsrat,nld:zwarte rat,eng:house rat}
+            Sciuridae [family]
+              Sciurus Linnaeus, 1758 [genus]
+                Sciurus vulgaris [species] {VERN=nld:eekhoorn,eng:squirrel, GROUP=Game mammals}
+        Osteichthyes [class]
+          Anguilliformes [order]
+            Anguillidae [family]
+              Anguilla [genus]
+                Anguilla anguilla [species] {VERN=nld:paling,eng:eel, ENV=freshwater}
+            Congridae [family]
+              Conger [genus]
+                Conger conger [species] {VERN=nld:zeepaling,nld:kongeraal,eng:conger eel, ENV=marine}
+          Atheriniformes [order]
+            Atherinidae [family]
+              Atherina [genus]
+                Atherina boyeri [species] {VERN=eng:boyers sand smelt,nld:kleine koornaarvis,eng:big scale sand smelt, ENV=marine}
+                Atherina presbyter [species] {VERN=nld:koornaarvis,eng:sand smelt, ENV=marine}
+          Batrachoidiformes [order]
+            Lophiidae [family]
+              Lophius [genus]
+                Lophius piscatorius [species] {VERN=nld:zeeduivel,eng:angler fish, ENV=marine}
+          Cyprinodontiformes [order]
+            Belonidae [family]
+              Belone [genus]
+                Belone belone [species] {VERN=nld:geep,eng:garfish, ENV=marine}
+          Gadiformes [order]
+            Gadidae [family] {VERN=nld:kabeljauwen,eng:cods, ENV=marine}
+              Brosme [genus]
+                Brosme brosme [species] {VERN=nld:lom,eng:torsk, ENV=marine}
+              Ciliata [genus]
+                Ciliata mustela [species] {VERN=nld:vijfdradige meun,eng:five bearded rockling, ENV=marine}
+              Gadus [genus]
+                Gadus morhua [species] {VERN=nld:kabeljauw,eng:cod, ENV=marine}
+              Lota [genus]
+                Lota lota [species] {VERN=nld:kwabaal,eng:burbot, ENV=freshwater}
+              Melanogrammus [genus]
+                Melanogrammus aeglefinus [species] {VERN=nld:schelvis,eng:haddock, ENV=marine}
+              Merlangius [genus]
+                Merlangius merlangus [species] {VERN=nld:wijting,eng:whiting, ENV=marine}
+              Molva [genus]
+                Molva dypterygia [species] {VERN=nld:blauwe leng,eng:blue ling, ENV=marine}
+                Molva molva [species] {VERN=nld:leng,eng:ling, ENV=marine}
+              Pollachius [genus]
+                Pollachius pollachius [species] {VERN=nld:pollak,eng:green pollack, ENV=marine}
+                Pollachius virens [species] {VERN=eng:pollack,nld:koolvis,eng:coalfish, ENV=marine}
+              Trisopterus [genus]
+                Trisopterus luscus [species] {VERN=nld:steenbolk,eng:pouting, ENV=marine}
+                Trisopterus minutus [species] {VERN=nld:dwergbolk,eng:poor cod, ENV=marine}
+            Merlucciidae [family]
+              Merluccius [genus]
+                Merluccius merluccius [species] {VERN=nld:heek,eng:hake, ENV=marine}
+          Gasterosteiformes [order]
+            Gasterosteidae [family] {VERN=nld:stekelbaarzen,eng:stickleback, ENV=freshwater}
+              Gasterosteus [genus]
+                Gasterosteus aculeatus [species] {VERN=nld:driedoornige stekelbaars,eng:three spined stickleback, ENV=freshwater}
+              Pungitius [genus]
+                Pungitius pungitius [species] {VERN=nld:tiendoornige stekelbaars,eng:ten spined stickleback, ENV=freshwater}
+              Spinachia [genus]
+                Spinachia spinachia [species] {VERN=nld:zeestekelbaars,eng:sea stickleback, ENV=marine}
+          Pectiformes [order]
+            Mullidae [family]
+              Mullus [genus]
+                Mullus surmuletus [species] {VERN=nld:zeebarbeel,nld:mul,eng:red mullet, ENV=marine}
+          Perciformes [order]
+            Ammodytidae [family]
+              Ammodytes [genus]
+                Ammodytes marinus [species] {VERN=nld:noorse zandspiering,eng:raitts sandeel, ENV=marine}
+                Ammodytes tobianus [species] {VERN=nld:zandspiering,eng:lesser sandeel, ENV=marine}
+              Hyperoplus [genus]
+                Hyperoplus lanceolatus [species] {VERN=nld:smelt,eng:greater sandeel, ENV=marine}
+            Anarhichadidae [family]
+              Anarhichas [genus]
+                Anarhichas lupus [species] {VERN=nld:zeewolf,eng:wolf fish, ENV=marine}
+            Blenniidae [family]
+              Lipophrys [genus]
+                Lipophrys pholis [species] {VERN=nld:slijmvis,eng:shanny, ENV=marine}
+            Callionymidae [family]
+              Callionymus [genus]
+                Callionymus lyra [species] {VERN=nld:pitvis,eng:common dragonet, ENV=marine}
+            Carangidae [family]
+              Trachurus [genus]
+                Trachurus trachurus [species] {VERN=eng:scad,nld:horsmakreel,eng:horse mackerel, ENV=marine}
+            Gobiidae [family]
+              Pomatoschistus [genus]
+                Pomatoschistus lozanoi [species] {VERN=nld:Lozano's grondel,eng:Lozano's goby, ENV=marine}
+                Pomatoschistus microps [species] {VERN=nld:brakwatergrondel,eng:common goby, ENV=freshwater}
+                Pomatoschistus minutus [species] {VERN=nld:dikkopje,eng:sand goby, ENV=marine}
+            Mugilidae [family] {VERN=nld:harders,eng:grey mullets, ENV=marine}
+              Chelon [genus]
+                Chelon labrosus [species] {VERN=nld:diklipharder,eng:thick lipped grey mullet, ENV=marine}
+              Liza [genus]
+                Liza aurata [species] {VERN=nld:goudharder,eng:golden grey mullet, ENV=marine}
+                Liza ramada [species] {VERN=nld:dunlipharder,eng:thin lipped grey mullet, ENV=marine}
+            Moronidae [family]
+              Dicentrarchus [genus]
+                Dicentrarchus labrax [species] {VERN=nld:zeebaars,eng:bass, ENV=marine}
+            Percidae [family] {VERN=nld:echte baarzen,nld:zoetwaterbaarzen,eng:perciform fish, ENV=freshwater}
+              Gymnocephalus Bloch, 1793 [genus]
+                Gymnocephalus cernua [species] {VERN=nld:pos,eng:ruffe, ENV=freshwater}
+              Perca [genus]
+                Perca fluviatilis [species] {VERN=nld:baars,eng:perch, ENV=freshwater}
+              Stizostedion [genus]
+                Stizostedion lucioperca [species] {VERN=nld:snoekbaars,eng:pikeperch, ENV=freshwater}
+                  =Sander lucioperca [species]
+            Sciaenidae [family]
+              Argyrosomus De la Pylaie, 1835 [genus]
+                Argyrosomus regius [species] {VERN=nld:ombervis,eng:meagre, ENV=marine}
+            Scombridae [family]
+              Scomber [genus]
+                Scomber japonicus [species] {VERN=nld:spaanse makreel,eng:chub mackerel, ENV=marine}
+                Scomber scombrus [species] {VERN=nld:makreel,eng:mackerel, ENV=marine}
+              Thunnus [genus]
+                Thunnus thynnus [species] {VERN=nld:tonijn,eng:northern blue fin tuna, ENV=marine}
+            Sparidae [family]
+              Pagellus [genus]
+                Pagellus bogaraveo [species] {VERN=nld:zeebrasem,eng:red sea bream, ENV=marine}
+              Spondyliosoma [genus]
+                Spondyliosoma cantharus [species] {VERN=nld:zeekarper,eng:black sea bream, ENV=marine}
+            Sphyraenidae [family]
+              Sphyraena [genus] {VERN=nld:barracuda,eng:barracuda, ENV=marine}
+            Trachinidae [family]
+              Echiichthys [genus]
+                Echiichthys vipera [species] {VERN=nld:kleine pieterman,eng:lesser weever, ENV=marine}
+              Trachinus Linnaeus, 1758 [genus]
+                Trachinus draco [species] {VERN=nld:grote pieterman,eng:greater weever, ENV=marine}
+            Zoarcidae [family]
+              Zoarces [genus]
+                Zoarces viviparus [species] {VERN=nld:puitaal,eng:eelpout, ENV=marine}
+          Siluriformes [order]
+            Siluridae [family]
+              Silurus [genus]
+                Silurus glanis [species] {VERN=nld:meerval,eng:catfish, ENV=freshwater}
+          Syngnathiformes [order]
+            Syngnathidae [family]
+              Syngnathus [genus]
+                Syngnathus acus [species] {VERN=nld:grote zeenaald,eng:great pipe fish, ENV=marine}
+        Reptilia [class] {VERN=nld:reptielen,eng:reptiles}
+          Squamata [order]
+            Anguidae [family]
+              Anguis [genus]
+                Anguis fragilis [species] {VERN=nld:hazelworm,eng:slow worm}
+            Colubridae [family]
+              Coronella [genus]
+                Coronella austriaca [species] {VERN=nld:gladde slang,eng:smooth snake}
+              Natrix [genus]
+                Natrix natrix [species] {VERN=nld:ringslang,eng:grass snake}
+            Lacertidae [family]
+              Lacerta [genus]
+                Lacerta agilis [species] {VERN=nld:duinhagedis,nld:heihagedis,nld:zandhagedis,eng:sand lizard}
+                Lacerta vivipara [species] {VERN=nld:kleine hagedis,nld:levendbarende hagedis,eng:viviparous lizard}
+                  =Zootoca vivipara [species]
+              Podarcis [genus]
+                Podarcis muralis (Laurenti, 1768) [species]
+                  =Lacerta muralis (Laurenti, 1768) [species] {VERN=nld:muurhagedis,eng:common wall lizard}
+            Viperidae [family]
+              Vipera Laurenti, 1768 [genus]
+                Vipera berus [species] {VERN=nld:adder,eng:adder}
+          Testudines [order]
+            Emydidae [family]
+              Emys [genus]
+                Emys orbicularis [species] {VERN=nld:europese moerasschildpad,eng:european pond turtle}
     Cnidaria [phylum]
       Anthozoa [class] {VERN=nld: bloemdieren}
       Hydrozoa [class] {VERN=nld:poliepen,nld:hydroïdpoliepen,eng:polyps}
