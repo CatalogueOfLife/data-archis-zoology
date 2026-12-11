@@ -1595,8 +1595,8 @@ Animalia [kingdom]
               Mammuthus [genus] {VERN=nld:mammoet,eng:mammoth}
                 Mammuthus primigenius [species] {VERN=nld:wolharige mammoet,eng:wooly mammoth}
           Rodentia [order] {VERN=nld:knaagdieren,eng:rodents}
-            Large rodent [unranked] {NT=other,VERN=nld:groot knaagdier}
-            Small_rodent [unranked] {NT=other,VERN=nld:klein knaagdier}
+            Large rodent [unranked] {NT=other, VERN=nld:groot knaagdier}
+            Small rodent [unranked] {NT=other, VERN=nld:klein knaagdier}
             Arvicolidae [family]
               Arvicola [genus] {VERN=nld:woelrat,nld:waterrat,eng:water vole}
                 Arvicola sapidus [species] {VERN=nld:zuidelijke waterrat,eng:southwestern water vole}
